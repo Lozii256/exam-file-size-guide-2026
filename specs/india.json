@@ -1,0 +1,1204 @@
+{
+  "meta": {
+    "country": "India",
+    "region_iso": "IN",
+    "language": "en",
+    "last_verified": "2026-12-20",
+    "verification_rule": "verified=true means the values were checked on 2026-12-20 against the official notice/guideline (or a compilation that directly cross-checked it). verified=false means sources conflict or the value comes from an older or secondary source — confirm on the official portal before applying. Upload-screen numbers always take precedence.",
+    "disclaimer": "Exam and government upload rules change every cycle. Verify against the official notice or the number shown on the upload screen before submitting. No guarantee of acceptance is implied.",
+    "official_sources": [
+      "ssc.gov.in — SSC CGL 2026 Notice (2026-05-21), SSC CHSL 2026 Notice (2026-09-07)",
+      "nta.gov.in — NEET (UG) 2026, JEE (Main) 2026, CUET (UG) 2026, UGC-NET Dec 2026, CSIR-UGC NET Dec 2026 Information Bulletins",
+      "ibpsreg.ibps.in — Document scan & upload instructions (CRP PO/MT-XVI, Clerk, SO, RRB), Annexure III",
+      "uti.mypancenter.com (UTIITSL PAN) and Protean (NSDL) PAN guidelines",
+      "passportindia / Passport Seva photo & signature upload instructions (2026)",
+      "upsc.gov.in — Online application FAQ and guidelines",
+      "gate.iitg.ac.in / GOAPS — GATE 2026 instructions",
+      "cdnbbsr.s3waas.gov.in — CBSE CTET September 2026 Information Bulletin",
+      "rrbapply.gov.in — RRB CEN notices",
+      "bseh.org.in — HTET-2026 Information Bulletin (clause 12(n))",
+      "ociservices.gov.in — OCI photo specification PDF; MHA OCI FAQ",
+      "indianvisaonline.gov.in — Indian Visa Online guidance",
+      "ignou.ac.in — IGNOU admission guidance",
+      "admission.uod.ac.in — DU admission portal guidance",
+      "tneaonline.org — TNEA guidance"
+    ],
+    "tool_home": "https://pixbori.com/en/"
+  },
+  "specs": [
+    {
+      "id": "IN-01-photo",
+      "exam": "SSC CGL 2026 / SSC CHSL 2026",
+      "authority": "Staff Selection Commission (SSC)",
+      "document": "Photo",
+      "format": "Live camera capture (no photo file upload in the 2026 application module)",
+      "dimensions": {
+        "note": "No file pixel or KB specification in the 2026 notices. The photo is captured live in the application module: facing the camera, no cap, glasses or mask."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "Live photo captured inside the application module (camera capture)",
+        "No cap, no glasses, no mask",
+        "Front-facing"
+      ],
+      "note": "Legacy reference only: older notices required a photo file of 20–50 KB, 3.5 × 4.5 cm. Apply this only if a specific notice or regional office asks for a photo file.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "SSC CGL 2026 Notice PDF (ssc.gov.in, 2026-05-21)",
+        "SSC CHSL 2026 Notice (2026-09-07)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ssc-photo-signature-size/",
+        "https://pixbori.com/en/compress-image-to-500kb/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-01-signature",
+      "exam": "SSC CGL 2026 / SSC CHSL 2026",
+      "authority": "Staff Selection Commission (SSC)",
+      "document": "Signature",
+      "format": "JPEG/JPG",
+      "dimensions": {
+        "width_cm": 6.0,
+        "height_cm": 2.0,
+        "note": "Notice §9.6 says about 6.0 cm (width) × 2.0 cm (height). Annexure-IV says about 4.0 cm × 2.0 cm — the notice is internally inconsistent. No pixel specification."
+      },
+      "file_size": {"min": 10, "min_unit": "KB", "max": 20, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "JPEG/JPG, 10–20 KB",
+        "Signature must be clearly legible",
+        "Keep the aspect close to 3:1–2:1 (e.g. 6:2 or 4:2 crop)"
+      ],
+      "note": "The width in the notice body (§9.6, 6.0 cm) differs from Annexure-IV (4.0 cm); there is no pixel limit. If you applied via Aadhaar authentication, the notice (§9.3) says non-compliance with photo/signature specifications is not a ground for rejection.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "SSC CGL 2026 Notice PDF (ssc.gov.in, 2026-05-21)",
+        "SSC CHSL 2026 Notice (2026-09-07)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ssc-photo-signature-size/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-20kb/",
+        "https://pixbori.com/en/signature-resizer/",
+        "https://pixbori.com/en/photo-signature-resizer/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-02-photo",
+      "exam": "NEET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "note": "No official pixel or cm specification in the Information Bulletin. 3.5 × 4.5 cm is a value used by secondary sites, not an official rule."
+      },
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": [
+        "Colour or black-and-white permitted",
+        "White background",
+        "Face 80% of the frame, ears visible, no mask",
+        "Live photo captured separately in the application form",
+        "Postcard-size (4 × 6 in) prints are no longer uploaded: bring 6–8 passport prints and 4–6 postcard prints to the exam hall / counselling"
+      ],
+      "note": "Do not use background removal or face reshaping — fabricated or de-shaped photos are a stated rejection ground.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "NTA — NEET (UG) 2026 Information Bulletin PDF (nta.gov.in)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/passport-photo/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-02-signature",
+      "exam": "NEET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification in the Information Bulletin."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 100, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG, 10–100 KB", "Clearly legible signature"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — NEET (UG) 2026 Information Bulletin PDF (nta.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-100kb/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-02-thumb",
+      "exam": "NEET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Thumb impression (both hands / fingers)",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification."},
+      "file_size": {"min": 50, "min_unit": "KB", "max": 200, "max_unit": "KB", "note": "Step 2 of the bulletin says 10–200 KB; a later page says 50–300 KB. 50–200 KB satisfies both."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG", "Meet both inconsistent ranges (50–200 KB); the upload screen number wins"],
+      "note": "Internal contradiction in the bulletin: Step 2 = 10–200 KB, later section = 50–300 KB. Target 50–200 KB to be safe.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — NEET (UG) 2026 Information Bulletin PDF (nta.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-02-certificate-pdf",
+      "exam": "NEET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Certificates (Category / Class X / PwBD / UDID)",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 300, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF, 50 KB–300 KB"],
+      "note": "Check the result size after PDF compression — a file below the 50 KB minimum is also rejected.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — NEET (UG) 2026 Information Bulletin PDF (nta.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf/",
+        "https://pixbori.com/en/compress-pdf-to-100kb/",
+        "https://pixbori.com/en/compress-pdf-to-200kb/",
+        "https://pixbori.com/en/compress-pdf-to-300kb/"
+      ]
+    },
+    {
+      "id": "IN-02-identity-proof-jpg",
+      "exam": "NEET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Identity proof (non-Aadhaar route)",
+      "format": "JPG/JPEG",
+      "dimensions": null,
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG, 10–200 KB; other listed documents are PDF 50–300 KB"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — NEET (UG) 2026 Information Bulletin PDF (nta.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-03-photo",
+      "exam": "JEE (Main) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No official pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": [
+        "Colour",
+        "White background",
+        "Face 80% of the frame, ears visible, no mask",
+        "Live photo captured separately in the form"
+      ],
+      "note": "JEE Main and NEET share the photo/signature ranges; NEET additionally accepts black-and-white and asks for a thumb impression.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "IN-03-signature",
+      "exam": "JEE (Main) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 100, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG", "Clearly legible"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-100kb/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-03-certificate-pdf",
+      "exam": "JEE (Main) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Class X certificate / UDID certificate",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 300, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF, 50–300 KB"],
+      "note": "Session 1 of JEE Main 2027 is reported to keep the same ranges (secondary source, Nov 2026) — re-confirm in the 2027 bulletin.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-300kb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-03-identity-proof-jpg",
+      "exam": "JEE (Main) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Identity proof (non-Aadhaar route)",
+      "format": "JPG/JPEG",
+      "dimensions": null,
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG, 10–200 KB"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-04-photo",
+      "exam": "IBPS 2026-27 (PO/MT, Clerk, SO, RRB)",
+      "authority": "Institute of Banking Personnel Selection (IBPS) — Annexure III",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_px": 200,
+        "height_px": 230,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "4.5 cm (height) × 3.5 cm (width); 200×230 px is the preferred pixel size."
+      },
+      "file_size": {"min": 20, "min_unit": "KB", "max": 50, "max_unit": "KB"},
+      "background": "Light / white",
+      "taken_within_months": null,
+      "requirements": ["Recent colour passport-style photo", "Light or white background"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["ibpsreg.ibps.in — Document scan & upload instructions (2026 CRP PO/MT-XVI etc.), Annexure III"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ibps-photo-signature-size/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-04-signature",
+      "exam": "IBPS 2026-27 (PO/MT, Clerk, SO, RRB)",
+      "authority": "Institute of Banking Personnel Selection (IBPS) — Annexure III",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"width_px": 140, "height_px": 60, "note": "140×60 px preferred."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 20, "max_unit": "KB"},
+      "background": "White paper",
+      "taken_within_months": null,
+      "requirements": ["Black ink on white paper", "No block capitals", "Must match the signature used on the attendance sheet"],
+      "note": "A signature that differs from the attendance-sheet signature can lead to disqualification.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["ibpsreg.ibps.in — Document scan & upload instructions, Annexure III"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ibps-photo-signature-size/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image-to-20kb/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-04-thumb",
+      "exam": "IBPS 2026-27 (PO/MT, Clerk, SO, RRB)",
+      "authority": "Institute of Banking Personnel Selection (IBPS) — Annexure III",
+      "document": "Left thumb impression",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_px": 240,
+        "height_px": 240,
+        "width_cm": 3.0,
+        "height_cm": 3.0,
+        "note": "240×240 px preferred at 200 DPI (3×3 cm)."
+      },
+      "file_size": {"min": 20, "min_unit": "KB", "max": 50, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Black or blue ink", "JPG/JPEG"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["ibpsreg.ibps.in — Document scan & upload instructions, Annexure III"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ibps-photo-signature-size/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-04-declaration",
+      "exam": "IBPS 2026-27 (PO/MT, Clerk, SO, RRB)",
+      "authority": "Institute of Banking Personnel Selection (IBPS) — Annexure III",
+      "document": "Handwritten declaration",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_px": 800,
+        "height_px": 400,
+        "width_cm": 10.0,
+        "height_cm": 5.0,
+        "note": "800×400 px at 200 DPI (10×5 cm)."
+      },
+      "file_size": {"min": 50, "min_unit": "KB", "max": 100, "max_unit": "KB"},
+      "background": "White paper",
+      "taken_within_months": null,
+      "requirements": [
+        "Handwritten in black ink on white paper, in English, no block capitals",
+        "Exact text: \"I, ___ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.\"",
+        "Must match the attendance-sheet signature"
+      ],
+      "note": "Copy the declaration text exactly; typos are a common rejection reason.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["ibpsreg.ibps.in — Document scan & upload instructions, Annexure III"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/ibps-photo-signature-size/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-05-protean-photo",
+      "exam": "PAN card — Protean (formerly NSDL)",
+      "authority": "Protean / Income Tax Department",
+      "document": "Photo",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 197,
+        "height_px": 276,
+        "width_cm": 2.5,
+        "height_cm": 3.5,
+        "note": "3.5 cm (height) × 2.5 cm (width) at 200 DPI ≈ 197×276 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 20, "max_unit": "KB", "note": "Some upload pages say 50 KB, the scan spec table says 20 KB — stay at or below 20 KB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Colour photo", "200 DPI"],
+      "note": "DPI metadata is not written by browser tools; if the upload screen rejects the DPI tag, save it from an editor that can set DPI.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Protean (NSDL) PAN guidelines (cross-checked by secondary compilations, Oct 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/compress-image-to-20kb/"
+      ]
+    },
+    {
+      "id": "IN-05-protean-signature",
+      "exam": "PAN card — Protean (formerly NSDL)",
+      "authority": "Protean / Income Tax Department",
+      "document": "Signature",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 354,
+        "height_px": 157,
+        "width_cm": 4.5,
+        "height_cm": 2.0,
+        "note": "2 × 4.5 cm at 200 DPI ≈ 354×157 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 10, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPEG", "200 DPI"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Protean (NSDL) PAN guidelines (cross-checked by secondary compilations, Oct 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-05-protean-documents",
+      "exam": "PAN card — Protean (formerly NSDL)",
+      "authority": "Protean / Income Tax Department",
+      "document": "Supporting documents",
+      "format": "JPEG / PDF",
+      "dimensions": {"note": "200 DPI grayscale scan."},
+      "file_size": {"min": null, "min_unit": "KB", "max": 300, "max_unit": "KB", "note": "Per page."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["200 DPI grayscale", "Max 300 KB per page"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Protean (NSDL) PAN guidelines (cross-checked by secondary compilations, Oct 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf/",
+        "https://pixbori.com/en/grayscale-image/",
+        "https://pixbori.com/en/compress-pdf-to-300kb/"
+      ]
+    },
+    {
+      "id": "IN-05-utiitsl-photo",
+      "exam": "PAN card — UTIITSL",
+      "authority": "UTIITSL",
+      "document": "Photo",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 213,
+        "height_px": 213,
+        "note": "213×213 px at 300 DPI."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 30, "max_unit": "KB", "note": "Under 30 KB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Colour photo", "300 DPI"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["UTIITSL PAN portal scan specification & crop tool (uti.mypancenter.com)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-05-utiitsl-signature",
+      "exam": "PAN card — UTIITSL",
+      "authority": "UTIITSL",
+      "document": "Signature",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 400,
+        "height_px": 200,
+        "note": "400×200 px is widely cited in secondary sources; the official UTIITSL page does not state pixel dimensions (unconfirmed)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 60, "max_unit": "KB", "note": "Under 60 KB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Black-and-white signature", "600 DPI"],
+      "note": "Pixel dimensions taken from secondary compilations (unconfirmed on official site).",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["UTIITSL PAN portal scan specification (uti.mypancenter.com)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/grayscale-image/"
+      ]
+    },
+    {
+      "id": "IN-05-utiitsl-documents",
+      "exam": "PAN card — UTIITSL",
+      "authority": "UTIITSL",
+      "document": "Supporting documents",
+      "format": "PDF",
+      "dimensions": {"note": "200 DPI scan."},
+      "file_size": {"min": null, "min_unit": "KB", "max": 2, "max_unit": "MB", "note": "Combined PDF up to 2 MB (secondary source)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["200 DPI", "Combined PDF"],
+      "note": "2 MB combined-PDF cap is from a secondary source.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["UTIITSL PAN portal scan specification (secondary cross-check)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf/",
+        "https://pixbori.com/en/compress-pdf-to-2mb/",
+        "https://pixbori.com/en/merge-images-pdf/"
+      ]
+    },
+    {
+      "id": "IN-06-photo",
+      "exam": "Passport Seva (online application)",
+      "authority": "Ministry of External Affairs — Passport Seva",
+      "document": "Photo",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px": 630,
+        "height_px": 810,
+        "width_mm": 35,
+        "height_mm": 45,
+        "note": "Exactly 630×810 px for online upload (7:9 ratio, same as 35×45 mm print)."
+      },
+      "file_size": {"min": 20, "min_unit": "KB", "max": 250, "max_unit": "KB", "note": "Under 250 KB (typically 20–250 KB)."},
+      "background": "White",
+      "taken_within_months": 6,
+      "requirements": [
+        "Colour photo",
+        "White background",
+        "Face about 80% of the frame",
+        "No glasses (reflection is a rejection ground)",
+        "Unaltered — no background removal or computer editing"
+      ],
+      "note": "Export 630×810 px from the original photo; do not upscale a 413×531 px passport file. Max 12 upload attempts.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "Passport Seva Photo & Signature Upload Instructions PDF (2026)",
+        "Embassy of India, Astana notice PDF (2026-07-01)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/passport-photo/"
+      ]
+    },
+    {
+      "id": "IN-06-signature",
+      "exam": "Passport Seva (online application)",
+      "authority": "Ministry of External Affairs — Passport Seva",
+      "document": "Signature",
+      "format": "JPEG",
+      "dimensions": {"note": "Some compilations mention 300×150 px and 10–150 KB; the upload instructions state under 100 KB."},
+      "file_size": {"min": null, "min_unit": "KB", "max": 100, "max_unit": "KB", "note": "Under 100 KB per Passport Seva upload instructions; some guides say 10–150 KB."},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["Black or blue ink on white background", "JPEG", "Max 12 upload attempts"],
+      "note": "Where a guide disagrees with the upload screen, the screen wins.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Passport Seva Photo & Signature Upload Instructions PDF (2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-100kb/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-07-photo",
+      "exam": "UPSC Civil Services / other UPSC exams",
+      "authority": "Union Public Service Commission (UPSC)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "White background, 3/4 face."},
+      "file_size": {"min": 20, "min_unit": "KB", "max": 200, "max_unit": "KB", "note": "Guideline PDF: 20–200 KB; UPSC FAQ: 20–300 KB. Follow the guideline, confirm on the screen."},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["White background", "3/4 face view"],
+      "note": "Checked against UPSC online application guidelines/FAQ on 2026-12-18; re-confirm against the current year's official notification.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["UPSC online application FAQ and guidelines (up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "IN-07-signature",
+      "exam": "UPSC Civil Services / other UPSC exams",
+      "authority": "Union Public Service Commission (UPSC)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"width_px_range": [350, 500], "note": "About 350–500 px per secondary summary."},
+      "file_size": {"min": 20, "min_unit": "KB", "max": 100, "max_unit": "KB", "note": "Guideline PDF: 20–100 KB; FAQ says up to 300 KB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG"],
+      "note": "Checked 2026-12-18; re-confirm with the current notification.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["UPSC online application FAQ and guidelines (up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-07-certificate-pdf",
+      "exam": "UPSC Civil Services / other UPSC exams",
+      "authority": "Union Public Service Commission (UPSC)",
+      "document": "Certificates / mark sheets",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 300, "max_unit": "KB", "note": "Per page."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Prescribed file names (e.g. photo, signature, board_certificate) — rename the file yourself before uploading"],
+      "note": "Checked 2026-12-18; re-confirm with the current notification.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["UPSC online application guidelines (up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-300kb/",
+        "https://pixbori.com/en/compress-pdf-to-100kb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-07-photo-id-pdf",
+      "exam": "UPSC Civil Services / other UPSC exams",
+      "authority": "Union Public Service Commission (UPSC)",
+      "document": "Photo ID",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 20, "min_unit": "KB", "max": 300, "max_unit": "KB", "note": "Guidelines and FAQ disagree (20–300 KB vs 50–300 KB)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF"],
+      "note": "Conflicting guideline vs FAQ ranges; 50–300 KB satisfies both. Checked 2026-12-18.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["UPSC online application FAQ and guidelines (up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-300kb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-08-photo",
+      "exam": "GATE 2026 (GOAPS)",
+      "authority": "IIT Guwahati / GOAPS",
+      "document": "Photo",
+      "format": "JPEG/JPG",
+      "dimensions": {
+        "width_px_range": [200, 530],
+        "height_px_range": [260, 690],
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "ratio": "0.66–0.89",
+        "note": "IIT Guwahati 2026 guidance: 200×260 – 530×690 px. Other compilations say 240×320 – 480×640 px."
+      },
+      "file_size": {"min": 5, "min_unit": "KB", "max": 600, "max_unit": "KB", "note": "IIT Guwahati 2026: 5–600 KB. Other compilations: 20–200 KB (conflict)."},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["White background", "Face 60–70%", "Aspect ratio 0.66–0.89"],
+      "note": "Sources conflict — the number shown on the GOAPS upload screen takes precedence. Re-confirm with the GATE 2027 notice.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["GATE 2026 GOAPS / IIT Guwahati instructions (cross-checked by secondary compilations, Aug–Sep 2025)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/"
+      ]
+    },
+    {
+      "id": "IN-08-signature",
+      "exam": "GATE 2026 (GOAPS)",
+      "authority": "IIT Guwahati / GOAPS",
+      "document": "Signature",
+      "format": "JPEG/JPG",
+      "dimensions": {
+        "width_px_range": [250, 580],
+        "height_px_range": [80, 180],
+        "ratio": "1:2.75–3.75",
+        "note": "IIT Guwahati 2026: 250×80 – 580×180 px."
+      },
+      "file_size": {"min": 3, "min_unit": "KB", "max": 300, "max_unit": "KB", "note": "IIT Guwahati 2026: 3–300 KB. Other compilations: 5–200 KB (conflict)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Black or dark-blue ink", "Aspect ratio 1:2.75–3.75"],
+      "note": "Conflicting sources — the upload-screen number wins. Re-confirm with the GATE 2027 notice.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["GATE 2026 GOAPS / IIT Guwahati instructions (cross-checked by secondary compilations, Aug–Sep 2025)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-09-photo",
+      "exam": "CTET September 2026",
+      "authority": "Central Board of Secondary Education (CBSE)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {"width_cm": 3.5, "height_cm": 4.5, "note": "3.5 cm (width) × 4.5 cm (height). No pixel specification (the bulletin gives cm only)."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 100, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG", "No live photo capture — photo is matched at the exam centre"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["CBSE CTET September 2026 Information Bulletin PDF (cdnbbsr.s3waas.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-100kb/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "IN-09-signature",
+      "exam": "CTET September 2026",
+      "authority": "Central Board of Secondary Education (CBSE)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"width_cm": 3.5, "height_cm": 1.5, "note": "3.5 cm (length) × 1.5 cm (height); no pixel specification."},
+      "file_size": {"min": 3, "min_unit": "KB", "max": 30, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG"],
+      "note": "Minimum 3 KB — check that compression did not push it lower.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["CBSE CTET September 2026 Information Bulletin PDF (cdnbbsr.s3waas.gov.in)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-10-photo",
+      "exam": "CUET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No official pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["Colour", "White background", "Face 80% of the frame, ears visible, no mask", "Live photo captured separately"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — CUET (UG) 2026 Information Bulletin PDF (nta.gov.in, 2026-01-03)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "IN-10-signature",
+      "exam": "CUET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 50, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG, 10–50 KB (the 2026 range — not the old 4–30 KB)"],
+      "note": "A 100 KB signature prepared for JEE/NEET will be rejected by CUET (50 KB max).",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — CUET (UG) 2026 Information Bulletin PDF (nta.gov.in, 2026-01-03)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-50kb/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-10-certificate-pdf",
+      "exam": "CUET (UG) 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "PwD / UDID certificate",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 300, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF, 50–300 KB"],
+      "note": "Identity proof (non-Aadhaar route): JPG 10–200 KB.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — CUET (UG) 2026 Information Bulletin PDF (nta.gov.in, 2026-01-03)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-300kb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-11-photo",
+      "exam": "UGC-NET December 2026 / Joint CSIR-UGC NET 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["White background", "Face 80%", "Live photo (UGC NET captures in form; CSIR — check your form)"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — UGC-NET December 2026 Bulletin", "NTA — CSIR-UGC NET December 2026 Bulletin"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-11-signature",
+      "exam": "UGC-NET December 2026 / Joint CSIR-UGC NET 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {"note": "No pixel specification."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 50, "max_unit": "KB", "note": "Some sections also state 4–30 KB; 10–30 KB passes both."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG"],
+      "note": "To satisfy both the 10–50 KB and the older 4–30 KB wording, target 10–30 KB.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — UGC-NET December 2026 Bulletin", "NTA — CSIR-UGC NET December 2026 Bulletin"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-50kb/"
+      ]
+    },
+    {
+      "id": "IN-11-certificate-pdf",
+      "exam": "UGC-NET December 2026 / Joint CSIR-UGC NET 2026",
+      "authority": "National Testing Agency (NTA)",
+      "document": "PwD / UDID certificate and other documents",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 300, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF, 50–300 KB"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["NTA — UGC-NET December 2026 Bulletin", "NTA — CSIR-UGC NET December 2026 Bulletin"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-300kb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-12-photo",
+      "exam": "RRB Railway (NTPC, Group D, etc.)",
+      "authority": "Railway Recruitment Boards (rrbapply.gov.in)",
+      "document": "Photo",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_px": 320,
+        "height_px": 240,
+        "width_mm": 35,
+        "height_mm": 45,
+        "note": "35×45 mm or 320×240 px (~100 DPI)."
+      },
+      "file_size": {"min": 20, "min_unit": "KB", "max": 100, "max_unit": "KB", "note": "Varies by CEN: 20–50 / 30–70 / 50–100 KB."},
+      "background": "White / light",
+      "taken_within_months": null,
+      "requirements": ["Recent colour photo", "Front-facing, both ears visible", "No cap or sunglasses"],
+      "note": "Conflicting ranges across CEN notices; use the number shown on rrbapply.gov.in for your CEN.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["RRB CEN instructions — rrbapply.gov.in (cross-checked by secondary compilations, Oct 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-12-signature",
+      "exam": "RRB Railway (NTPC, Group D, etc.)",
+      "authority": "Railway Recruitment Boards (rrbapply.gov.in)",
+      "document": "Signature",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_px": 140,
+        "height_px": 60,
+        "width_mm": 50,
+        "height_mm": 20,
+        "note": "140×60 px (~50×20 mm). For 30–70 KB bands, exporting at 394×157 px (200 DPI equivalent) is suggested by a secondary compilation."
+      },
+      "file_size": {"min": 10, "min_unit": "KB", "max": 70, "max_unit": "KB", "note": "Varies by CEN: 10–20 / 20–50 / 30–70 KB."},
+      "background": "White paper",
+      "taken_within_months": null,
+      "requirements": ["Black ink on white paper", "Running cursive only — no block capitals or print letters"],
+      "note": "A 140×60 px JPEG often comes out at 4–9 KB and is rejected by 'minimum 30 KB' CENs. Export at larger pixels (e.g. 394×157) if the notice requires a minimum. Compression tools only reduce size; they cannot increase it.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["RRB CEN instructions — rrbapply.gov.in (cross-checked by secondary compilations, Oct 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-13-photo",
+      "exam": "HTET 2026",
+      "authority": "Board of School Education Haryana (BSEH)",
+      "document": "Photo",
+      "format": "JPG",
+      "dimensions": {"width_cm": 3.5, "height_cm": 4.5, "note": "Some secondary compilations also state a max of 276×354 px (200 DPI equivalent)."},
+      "file_size": {"min": 20, "min_unit": "KB", "max": 50, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": null,
+      "requirements": ["Recent colour photo", "White background", "Face about 60%"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["HTET-2026 Information Bulletin, clause 12(n) (BSEH, Nov 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-50kb/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-13-signature",
+      "exam": "HTET 2026",
+      "authority": "Board of School Education Haryana (BSEH)",
+      "document": "Signature",
+      "format": "JPG",
+      "dimensions": null,
+      "file_size": {"min": 10, "min_unit": "KB", "max": 20, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["HTET-2026 Information Bulletin, clause 12(n) (BSEH, Nov 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-20kb/",
+        "https://pixbori.com/en/signature-resizer/"
+      ]
+    },
+    {
+      "id": "IN-13-thumb",
+      "exam": "HTET 2026",
+      "authority": "Board of School Education Haryana (BSEH)",
+      "document": "Thumb impression",
+      "format": "JPG",
+      "dimensions": null,
+      "file_size": {"min": 10, "min_unit": "KB", "max": 30, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG", "Left/right hand as shown on the upload screen"],
+      "note": "Optional-document PDF 50–200 KB range is unconfirmed.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["HTET-2026 Information Bulletin, clause 12(n) (BSEH, Nov 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/crop-images/"
+      ]
+    },
+    {
+      "id": "IN-14-photo",
+      "exam": "OCI card",
+      "authority": "Ministry of Home Affairs / OCI Services",
+      "document": "Photo",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px_range": [200, 900],
+        "height_px_range": [200, 900],
+        "width_mm": 51,
+        "height_mm": 51,
+        "note": "Square, 51×51 mm (2×2 in). MHA OCI FAQ: 200×200–900×900 px; VFS USA page: 200–1500 px. 600–900 px square satisfies both."
+      },
+      "file_size": {"min": 10, "min_unit": "KB", "max": 200, "max_unit": "KB", "note": "MHA OCI FAQ: max 200 KB (10–200 KB per secondary). VFS USA: max 500 KB."},
+      "background": "Light solid (FAQ wording says 'not white' — re-confirm)",
+      "taken_within_months": null,
+      "requirements": ["Square, face 80%", "No retouching / no background removal (official: 'no retouching')"],
+      "note": "Sources conflict on background wording and max size. 600–900 px square JPEG under 200 KB passes both sets.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["OCI Services photo specification PDF (ociservices.gov.in)", "MHA OCI FAQ", "VFS USA OCI page (secondary)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image-to-200kb/"
+      ]
+    },
+    {
+      "id": "IN-14-signature",
+      "exam": "OCI card",
+      "authority": "Ministry of Home Affairs / OCI Services",
+      "document": "Signature",
+      "format": "JPEG",
+      "dimensions": {
+        "width_px_range": [200, 1500],
+        "height_px_range": [67, 500],
+        "ratio": "1:3",
+        "note": "VFS USA: ratio 1:3, 200×67 – 1500×500 px (secondary)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 500, "max_unit": "KB", "note": "VFS USA value (secondary)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPEG", "Ratio 1:3"],
+      "note": "Secondary (VFS USA) values — confirm on the OCI portal upload screen.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["VFS USA OCI guidance (secondary)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image-to-200kb/"
+      ]
+    },
+    {
+      "id": "IN-15-photo",
+      "exam": "India e-Visa (Indian Visa Online)",
+      "authority": "Bureau of Immigration / Indian Visa Online",
+      "document": "Photo",
+      "format": "JPEG",
+      "dimensions": {"ratio": "1:1 (square)", "note": "Square; general visa photo PDF mentions head 25–35 mm."},
+      "file_size": {"min": 10, "min_unit": "KB", "max": 1, "max_unit": "MB", "note": "e-Visa guidance: 10 KB–1 MB. General tourist visa photo PDF (different document): 10–300 KB."},
+      "background": "White / light",
+      "taken_within_months": null,
+      "requirements": ["Square JPEG", "Front-facing", "White/light background, no shadow or border", "Include top of head to chin"],
+      "note": "Visa-category documents conflict (10 KB–1 MB vs 10–300 KB); check the upload screen for your visa type.",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["Indian Visa Online guidance", "OCI / visa photo specification PDF (secondary cross-check, 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image-to-500kb/"
+      ]
+    },
+    {
+      "id": "IN-16-photo-signature",
+      "exam": "IGNOU admission",
+      "authority": "Indira Gandhi National Open University (IGNOU)",
+      "document": "Photo / Signature",
+      "format": "JPG",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 100, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG, max 100 KB"],
+      "note": "Checked 2026-12-18; confirm wording on the IGNOU admission portal.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["IGNOU admission guidance (checked up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-100kb/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "IN-16-document",
+      "exam": "IGNOU admission",
+      "authority": "Indira Gandhi National Open University (IGNOU)",
+      "document": "Documents",
+      "format": "JPG / PDF",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 200, "max_unit": "KB", "note": "Per page."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Max 200 KB per page (JPG/PDF)"],
+      "note": "Checked 2026-12-18; confirm on the IGNOU admission portal.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["IGNOU admission guidance (checked up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-200kb/",
+        "https://pixbori.com/en/compress-image-to-200kb/"
+      ]
+    },
+    {
+      "id": "IN-17-document",
+      "exam": "DU admission",
+      "authority": "University of Delhi",
+      "document": "Documents",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 50, "min_unit": "KB", "max": 1, "max_unit": "MB", "note": "Standard documents: 50 KB–1 MB. Additional documents: 50–500 KB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF"],
+      "note": "Checked 2026-12-18; re-confirm on the DU admission portal.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["DU admission portal guidance (checked up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-500kb/",
+        "https://pixbori.com/en/compress-pdf-to-1mb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-18-certificate",
+      "exam": "TNEA counselling",
+      "authority": "Tamil Nadu Engineering Admissions (TNEA)",
+      "document": "Certificates",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": 150, "min_unit": "KB", "max": 1, "max_unit": "MB", "note": "Per document."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["PDF"],
+      "note": "Checked 2026-12-18; re-confirm on the TNEA portal. Minimum 150 KB warning.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["TNEA guidance (checked up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf-to-1mb/",
+        "https://pixbori.com/en/compress-pdf/"
+      ]
+    },
+    {
+      "id": "IN-18-photo-signature",
+      "exam": "TNEA counselling",
+      "authority": "Tamil Nadu Engineering Admissions (TNEA)",
+      "document": "Photo and signature",
+      "format": "JPG/JPEG",
+      "dimensions": null,
+      "file_size": {"min": 20, "min_unit": "KB", "max": 50, "max_unit": "KB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["JPG/JPEG, 20–50 KB"],
+      "note": "Checked 2026-12-18; re-confirm on the TNEA portal.",
+      "verified": false,
+      "verified_date": "2026-12-18",
+      "sources": ["TNEA guidance (checked up to 2026-12-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-image-to-50kb/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    }
+  ]
+}

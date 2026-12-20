@@ -1,0 +1,289 @@
+# Exam & Government File Size Guide 2026
+
+**Verified 2026 photo, signature & PDF size requirements for India (SSC, IBPS, NEET, JEE, PAN), Korea, the US & global exams/visas, and Japan — plus machine-readable JSON.**
+
+Last verified: **20 December 2026 (KST)** · 50 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
+
+> Rules change every cycle. Always re-check against the official notice, or the number shown on the upload screen. Nothing here guarantees acceptance.
+
+---
+
+## Contents
+
+- [How to read this guide](#how-to-read-this-guide)
+- [India](#india) — SSC, NEET, JEE Main, IBPS, PAN, Passport Seva, UPSC, GATE, CTET, CUET, UGC NET, RRB, HTET, OCI, e-Visa, IGNOU, DU, TNEA
+- [Korea](#korea) — civil service, TOEIC, Korean History exam, TOPIK, resident card, university application, KORCHAM, KONEPS, Hometax
+- [United States and Global](#united-states-and-global) — DS-160, US passport, DV Lottery, UK passport, Schengen, Canada passport, LinkedIn, Discord, Gmail
+- [Japan](#japan) — 履歴書, マイナンバーカード, 運転免許証, パスポート, 在留カード, e-Tax
+- [Common pitfalls](#common-pitfalls)
+- [Machine-readable specs](#machine-readable-specs)
+- [Free browser-local tools (PixBori)](#free-browser-local-tools-pixbori)
+- [Sources and verification](#sources-and-verification)
+- [License](#license)
+
+---
+
+## How to read this guide
+
+| Mark | Meaning |
+|---|---|
+| ✅ | Confirmed on 2026-12-20 against the official notice/guideline, or against a compilation that directly cross-checked it. Conflicts are called out in the notes. |
+| ⚠️ | Sources conflict, or the value comes from an older or secondary source. **Confirm on the official portal before relying on it.** |
+
+- **File size** ranges are shown in the unit the official document uses (`KB` or `MB`). Minimums (e.g. `10–20 KB`) are enforced by many Indian and Japanese portals — a file *under* the minimum is rejected just like one over the maximum.
+- **Dimensions** are shown as `width × height` in pixels unless `cm` or `mm` is written.
+- If the upload screen and this guide disagree, **the upload screen wins**.
+- Every spec here also exists as JSON in [`specs/`](specs/) with sources, notes and `verified` flags.
+
+---
+
+## India
+
+Uploads for Indian exams and government services usually enforce **both a minimum and a maximum KB**. Watch the pixel dimensions too — cm-only notices (CTET, NEET, JEE) have no official pixel figure.
+
+| Exam (authority) | Document | Format | Dimensions | File size | Requirements & notes | ✓ |
+|---|---|---|---|---|---|---|
+| **SSC CGL / CHSL 2026** (SSC) | Photo | Live capture | — | — | Captured live in the application module in 2026 — no photo file upload; no cap, glasses or mask; front-facing. *Old file rule (20–50 KB, 3.5×4.5 cm) applies only if a regional office asks for a file.* | ✅ |
+| SSC CGL / CHSL 2026 | Signature | JPEG/JPG | ~6.0 × 2.0 cm (Annexure-IV: ~4.0 × 2.0 cm); no px spec | 10–20 KB | Notice §9.6 and Annexure-IV disagree on width. Keep a 3:1–2:1 crop. Aadhaar-authenticated applicants are not rejected for photo/signature specs (§9.3). | ✅ |
+| **NEET (UG) 2026** (NTA) | Photo | JPG/JPEG | — (3.5×4.5 cm is a secondary-site value) | 10–200 KB | Colour or B&W; white background; face 80 % incl. ears; no mask; live photo captured separately. No background removal or reshaping. | ✅ |
+| NEET (UG) 2026 | Signature | JPG/JPEG | — | 10–100 KB | Clearly legible. | ✅ |
+| NEET (UG) 2026 | Thumb impression (both hands) | JPG/JPEG | — | 50–200 KB | Bulletin contradicts itself: Step 2 says 10–200 KB, a later page 50–300 KB → **50–200 KB** satisfies both. | ✅ |
+| NEET (UG) 2026 | Certificates (Category / Class X / PwBD) | PDF | — | 50–300 KB | Check the result size — below 50 KB is also rejected. | ✅ |
+| NEET (UG) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
+| **JEE (Main) 2026** (NTA) | Photo | JPG/JPEG | — | 10–200 KB | Colour; white background; face 80 % incl. ears; no mask; live photo captured separately. | ✅ |
+| JEE (Main) 2026 | Signature | JPG/JPEG | — | 10–100 KB | Clearly legible. | ✅ |
+| JEE (Main) 2026 | Class X / UDID certificate | PDF | — | 50–300 KB | 2027 Session 1 is reported to keep the same ranges — re-confirm in the 2027 bulletin. | ✅ |
+| JEE (Main) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
+| **IBPS 2026-27** (PO/MT, Clerk, SO, RRB) | Photo | JPG/JPEG | 200×230 px (preferred); 4.5×3.5 cm | 20–50 KB | Recent colour passport-style photo; light/white background. | ✅ |
+| IBPS 2026-27 | Signature | JPG/JPEG | 140×60 px (preferred) | 10–20 KB | Black ink on white; no block capitals; must match the attendance-sheet signature. | ✅ |
+| IBPS 2026-27 | Left thumb impression | JPG/JPEG | 240×240 px (preferred; 200 DPI, 3×3 cm) | 20–50 KB | Black or blue ink. | ✅ |
+| IBPS 2026-27 | Handwritten declaration | JPG/JPEG | 800×400 px (200 DPI, 10×5 cm) | 50–100 KB | Black ink on white, English, no capitals. Exact text: *"I, ___ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required."* | ✅ |
+| **PAN — Protean (NSDL)** | Photo | JPEG | ~197×276 px (3.5×2.5 cm @ 200 DPI) | ≤20 KB (some pages say 50 KB — stay ≤20) | Colour. DPI metadata isn't written by browser tools — set it in an editor if the portal checks DPI. | ✅ |
+| PAN — Protean (NSDL) | Signature | JPEG | ~354×157 px (2×4.5 cm @ 200 DPI) | ≤10 KB | | ✅ |
+| PAN — Protean (NSDL) | Supporting documents | JPEG / PDF | 200 DPI | ≤300 KB per page | Grayscale scan. | ✅ |
+| **PAN — UTIITSL** | Photo | JPEG | 213×213 px (300 DPI) | <30 KB | Colour. | ✅ |
+| PAN — UTIITSL | Signature | JPEG | 400×200 px (widely cited; official pixel size unconfirmed) | <60 KB | Black & white, 600 DPI. | ✅ |
+| PAN — UTIITSL | Supporting documents | PDF | 200 DPI | ≤2 MB combined | Secondary-source value. | ✅ |
+| **Passport Seva** | Photo | JPEG | 630×810 px (7:9; print 35×45 mm) | 20–250 KB (under 250 KB) | Colour; white background; face ~80 %; no glasses; within 6 months; unaltered. Export from the original — don't upscale 413×531. Max 12 upload attempts. | ✅ |
+| Passport Seva | Signature | JPEG | — (some guides: 300×150 px) | <100 KB (some guides: 10–150 KB) | Black/blue ink on white. | ✅ |
+| **UPSC** | Photo | JPG/JPEG | — | 20–200 KB (FAQ: up to 300 KB) | White background; 3/4 face. Checked 2026-12-18 — re-confirm with the current notification. | ⚠️ |
+| UPSC | Signature | JPG/JPEG | ~350–500 px | 20–100 KB (FAQ: up to 300 KB) | Checked 2026-12-18. | ⚠️ |
+| UPSC | Certificates / mark sheets | PDF | — | 50–300 KB per page | Prescribed file names (photo, signature, board_certificate…) — rename yourself. | ⚠️ |
+| UPSC | Photo ID | PDF | — | 20–300 KB or 50–300 KB (guidelines vs FAQ) | Checked 2026-12-18. | ⚠️ |
+| **GATE 2026 (GOAPS)** | Photo | JPEG/JPG | 200×260 – 530×690 px; 3.5×4.5 cm; aspect 0.66–0.89 | 5–600 KB (other guides: 20–200 KB) | White background; face 60–70 %. Sources conflict — upload screen wins; re-confirm with the GATE 2027 notice. | ⚠️ |
+| GATE 2026 (GOAPS) | Signature | JPEG/JPG | 250×80 – 580×180 px; aspect 1:2.75–3.75 | 3–300 KB (other guides: 5–200 KB) | Black/dark-blue ink. Sources conflict. | ⚠️ |
+| **CTET Sept 2026** (CBSE) | Photo | JPG/JPEG | 3.5×4.5 cm (no px spec) | 10–100 KB | No live photo capture. | ✅ |
+| CTET Sept 2026 | Signature | JPG/JPEG | 3.5 × 1.5 cm | 3–30 KB | Minimum 3 KB — check after compressing. | ✅ |
+| **CUET (UG) 2026** (NTA) | Photo | JPG/JPEG | — | 10–200 KB | Colour; white background; face 80 %; live photo separate. | ✅ |
+| CUET (UG) 2026 | Signature | JPG/JPEG | — | 10–50 KB | 2026 range (not the old 4–30 KB). A 100 KB JEE/NEET signature is rejected by CUET. | ✅ |
+| CUET (UG) 2026 | PwD / UDID certificate | PDF | — | 50–300 KB | Identity proof (non-Aadhaar): JPG 10–200 KB. | ✅ |
+| **UGC-NET / CSIR-UGC NET Dec 2026** (NTA) | Photo | JPG/JPEG | — | 10–200 KB | White background; face 80 %; live photo. | ✅ |
+| UGC-NET / CSIR-UGC NET Dec 2026 | Signature | JPG/JPEG | — | 10–50 KB (some sections: 4–30 KB → 10–30 KB passes both) | | ✅ |
+| UGC-NET / CSIR-UGC NET Dec 2026 | PwD / UDID certificate | PDF | — | 50–300 KB | | ✅ |
+| **RRB Railway** (CEN-specific) | Photo | JPG/JPEG | 35×45 mm or 320×240 px (~100 DPI) | 20–50 / 30–70 / 50–100 KB by CEN | White/light background; front-facing; both ears visible; no cap/sunglasses. Use the number on rrbapply.gov.in for your CEN. | ⚠️ |
+| RRB Railway | Signature | JPG/JPEG | 140×60 px (~50×20 mm) | 10–20 / 20–50 / 30–70 KB by CEN | Black ink, running cursive only. A 140×60 JPEG often lands at 4–9 KB and fails "min 30 KB" CENs → export at 394×157 px for 30–70 KB bands. | ⚠️ |
+| **HTET 2026** (BSEH) | Photo | JPG | 3.5×4.5 cm | 20–50 KB | White background; colour; face ~60 %. | ✅ |
+| HTET 2026 | Signature | JPG | — | 10–20 KB | | ✅ |
+| HTET 2026 | Thumb impression | JPG | — | 10–30 KB | Left/right hand per screen. | ✅ |
+| **OCI card** | Photo | JPEG | square 51×51 mm; 200×200–900×900 px (MHA FAQ); VFS USA 200–1500 px | 10–200 KB (MHA FAQ; VFS USA: ≤500 KB) | 600–900 px square JPEG under 200 KB passes both. Light solid background (FAQ says "not white" — re-confirm). No retouching. | ⚠️ |
+| OCI card | Signature | JPEG | ratio 1:3 (200×67 – 1500×500 px) | ≤500 KB (VFS USA, secondary) | Confirm on the upload screen. | ⚠️ |
+| **India e-Visa** | Photo | JPEG | square | 10 KB–1 MB (general visa photo PDF: 10–300 KB) | White/light background; no shadow or border; top of head to chin. | ⚠️ |
+| **IGNOU** | Photo / Signature | JPG | — | ≤100 KB | Checked 2026-12-18. | ⚠️ |
+| IGNOU | Documents | JPG / PDF | — | ≤200 KB per page | Checked 2026-12-18. | ⚠️ |
+| **DU admission** | Documents | PDF | — | 50 KB–1 MB (additional docs 50–500 KB) | Checked 2026-12-18. | ⚠️ |
+| **TNEA** | Certificates | PDF | — | 150 KB–1 MB per document | Minimum 150 KB. Checked 2026-12-18. | ⚠️ |
+| TNEA | Photo & signature | JPG | — | 20–50 KB | Checked 2026-12-18. | ⚠️ |
+
+### India quick tips
+
+- **Minimums are traps.** SSC signature (10 KB), NEET certificate PDF (50 KB), CUET signature (10 KB) and TNEA certificate (150 KB) all reject files that are *too small*. Compression only lowers the size; if a file is under the minimum, export at larger pixels/higher quality instead.
+- **2026 SSC and NTA forms capture the photo live** — do not prepare a photo file for them unless the notice explicitly asks for one.
+- **JEE/NEET vs CUET signature**: JEE/NEET allow up to 100 KB; CUET caps at 50 KB.
+
+---
+
+## Korea
+
+Korean applications often use the same *3.5 × 4.5 cm* label with **different pixel and KB limits** per agency. Match the exact pixel size and limit the notice asks for.
+
+| Exam / document (authority) | Format | Dimensions | File size | Requirements & notes | ✓ |
+|---|---|---|---|---|---|
+| **국가공무원 응시원서** (국가공무원 채용시스템) | JPG, PNG | 3.5×4.5 cm (137×177 px) | <350 KB (350,000 bytes) | 6 months & solid background recommended; forehead/ears visible. Not allowed: uniform, 90°-rotated, blurry, partial face, small-face full upper body, ID rescan, turned body, one-axis distorted. Severe-disability exam exempt from size limit. | ✅ |
+| **지방공무원·교원임용 원서** (local.gosi.go.kr / education offices) | JPG | 3.5×4.5 cm, ≥100 DPI | ≤100 KB | Within 3 months (2026 Gyeonggi notice); colour, front face; photo-with-background, snap, or re-shot print not accepted. Check your province's notice. DPI must be set separately if the screen checks it. | ✅ |
+| **TOEIC / TOEIC Speaking** (YBM) | JPG only | 3×4 cm (300 DPI ≈ 354×472 px, reference only) | ≤6 MB | Within 6 months; colour front upper body; no hat; head 3.2–3.6 cm; both ears; shoulders only; white background. Old 500 KB / 115×150 px rule is obsolete. | ✅ |
+| **한국사능력검정시험** (국사편찬위원회) | JPG or GIF | 120×160 px recommended (~3×4 cm) | ≤3 MB recommended | Within 6 months; no hat; change allowed until 10:00 on exam day. Check that the result is exactly 120×160 px. | ✅ |
+| **반명함 3×4 cm** (common base size) | JPG | 3×4 cm (3:4); 300 DPI ≈ 354×472 px | — | No statutory standard. Some notices write 3.5×4.5 as "반명함" — follow the written number. Different ratio from the passport photo (7:9, 413×531). | ✅ |
+| **검정고시** (education offices / kged.go.kr) | JPG, GIF (online) | 3.5×4.5 cm (413×531 px) | ≤1 MB (online, 1 file) | Within 6 months; no hat; on-site submission needs 2 prints. Same spec for elementary/middle/high. | ✅ |
+| **TOPIK** (NIIED / 110.go.kr) | JPG/JPEG only | 3.5×4.5 cm (413×531 px example) | ≤200 KB | White background; within 6 months; head 2.5–3.5 cm; ears visible; no retouching (MOJ alien registration photo spec). | ✅ |
+| **주민등록증** (MOIS / 정부24) | JPG | 3.5×4.5 cm; Govt24: ≤900×1200 px (unconfirmed) | ≤1 MB (Govt24 example — unconfirmed) | Within 6 months; no hat; 3×4 no longer accepted (since 2020-02-07); a passport-spec photo works for both. The Govt24 file numbers come from a secondary source — confirm the screen. | ⚠️ |
+| **대학 원서** (진학어플라이 / 유웨이어플라이) | JPG/JPEG | 3×4 cm 반명함 (no px spec; 354×472 @300 DPI is a useful preset) | — (auto-resized) | 진학어플라이: within 3 months. University guidelines override (some say 6 months). Different from the CSAT 3.5×4.5 cm. | ✅ |
+| **대한상공회의소 자격시험** (KORCHAM — 컴활 등) | JPG, JPEG, PNG, GIF | 400×500 px (1:1.25 / 4:5) | — (no limit listed) | Converted to 400×500 px on registration; match 4:5 or it stretches. Rejected: full body, side, face-only, ID scan, stickers, background, webcam, mask. | ✅ |
+| **나라장터 제안서 PDF** (차세대 나라장터 / e-발주) | PDF | — | total ≤200 MB (차세대) / ≤300 MB (e-발주) | Total submission size, not per file. Unencrypt PDFs; avoid special characters; preview before submitting. | ✅ |
+| **홈택스 부속서류 PDF** (국세청) | PDF | — | ≤10 files, total ≤50 MB per submission | **2019 manual** — confirm the current Hometax screen (unconfirmed). Avoid `%`, `&`, `@` in file names. | ⚠️ |
+
+---
+
+## United States and Global
+
+| Exam / platform (authority) | Document | Format | Dimensions | File size | Requirements & notes | ✓ |
+|---|---|---|---|---|---|---|
+| **US visa DS-160** (U.S. Dept. of State) | Photo | JPEG only | 600×600 – 1200×1200 px, square | ≤240 KB | 24-bit sRGB; head 50–69 % (300–414 px at 600×600); eyes from bottom 56–69 % (336–414 px); white/off-white bg; within 6 months; no glasses; neutral. Compression ratio ≤20:1 — very small files (~<54 KB at 600×600) may be rejected. 600–800 px is safest. | ✅ |
+| **US passport** (print) | Photo | Photo print | 2×2 in (51×51 mm); 300 DPI = 600×600 px | — | Head 25–35 mm; eye level 28–35 mm from the bottom; white/off-white; colour; within 6 months; no glasses. | ✅ |
+| **US passport online renewal** | Digital photo | JPG/JPEG, PNG, HEIC, HEIF | Square 2×2 in | 54 KB–10 MB | Same composition as the print photo. HEIC accepted; convert to JPG if resizing. | ✅ |
+| **DV Lottery** | Photo | JPEG (.jpg) | exactly 600×600 px | ≤240 KB | 24-bit sRGB; white/off-white bg; head 50–69 %; within 6 months; no glasses. **DV-2027 instructions were not published as of 2026-12-20** — check dvprogram.state.gov; instructions take precedence. | ✅ |
+| **UK passport — digital** (GOV.UK) | Digital photo | Digital photo file | ≥600×750 px (4:5) | 50 KB–10 MB | Colour; no editing; taken in the last month; plain light background; front, mouth closed, eyes open; do not crop yourself. Min 50 KB — a 30 KB file is rejected. | ✅ |
+| **UK passport — print** | Photo | Photo print | 45 mm (h) × 35 mm (w) | — | Head 29–34 mm; taken in the last month. | ✅ |
+| **Schengen visa** | Photo | Photo print | 35×45 mm | — | 2 identical photos; within 6 months; face 70–80 % = 32–36 mm; neutral, mouth closed; light plain/white bg (ideal neutral grey); no shadow/red-eye/reflection; no head covering (religious exception). Spain rejects only <27 or >40 mm; under-9 children: 50–80 % (22–36 mm). No background removal. | ✅ |
+| **Canada passport — print** (Canada.ca) | Photo | Photo print | 50×70 mm (300 DPI ≈ 591×827 px) | — | Face 31–36 mm; 2 identical; white/light bg; within 6 months; commercial studio, no retouching; guarantor signs. | ✅ |
+| **Canada passport — digital** | Digital photo | JPEG (.jpg/.jpeg) | 3:2 portrait; 1,200×1,800 – 3,000×4,500 px | 200 KB–5 MB | Chin–crown 45–50 % of height; original camera file, unedited. | ✅ |
+| **LinkedIn profile photo** | Photo | JPG/PNG (not GIF) | ≥400×400 px; max 7,680×4,320 px | <8 MB | Circular crop; face ~60 %; convert HEIC to JPG first. 8000×6000 phone photos are too large. | ✅ |
+| **LinkedIn profile banner** | Cover image | JPG/PNG | 1584×396 px (4:1) | <8 MB | Mobile shows the centre; profile photo overlaps bottom-left → put text in the right two-thirds. Company Page cover: 1,512×256 px, ≤3 MB. | ✅ |
+| **Discord custom emoji** | Emoji | JPEG/PNG/GIF/WEBP | ≤128×128 px (shown 32×32) | <256 KB | GIF may be animated; animated slots depend on server boost tier; use transparent PNG if transparency is needed. | ✅ |
+| **Discord sticker** | Sticker | PNG / APNG | exactly 320×320 px (shown 160×160) | ≤512 KB | Sticker slots depend on server boost tier. | ✅ |
+| **Discord server icon** | Icon | PNG/JPG | ≥128×128 px (512×512 recommended; docs 1024×1024) | — | Circular crop. | ✅ |
+| **Gmail attachment limit** | Attachments | Any | — | **25 MB total** (personal) | Workspace admin-configurable; Enterprise Plus up to 50 MB send / 70 MB receive if enabled (from 2026-02). Over 25 MB, Gmail auto-switches to a Drive link; attachments count toward Google storage. | ✅ |
+
+---
+
+## Japan
+
+Japanese applications are driven by **cm/mm print sizes first**; online submission adds px/KB limits on top.
+
+| Exam / document (authority) | Format | Dimensions | File size | Requirements & notes | ✓ |
+|---|---|---|---|---|---|
+| **履歴書 (resume photo)** (厚労省様式例 / job sites) | JPG/PNG (digital) | 縦40 × 横30 mm (some forms 36–40 × 24–30 mm); digital 4:3, 560×420 or 600×450 px | ≤2 MB | No statutory standard. Fit the photo box on the form you use; print at 100 %. | ✅ |
+| **履歴書写真データ (web forms)** | JPG/JPEG or PNG | 4:3; 560×420 px (or 600×450 px) recommended | ≤2 MB | The form's own instruction takes precedence. Paper box size and digital ratio are separate things. | ✅ |
+| **マイナンバーカード — print** | Photo print | 4.5 × 3.5 cm | — | Within 6 months; front; no hat; no background; bright & sharp; printed 2.75×2.20 cm on the card. | ✅ |
+| **マイナンバーカード — online** | JPEG (.jpg), RGB colour (no CMYK) | 480–6000 px × 480–6000 px; 7:9 (35×45 mm) | 20 KB–7 MB | J-LIS: head 34±2 mm, top margin 4±2 mm. Edited/composited photos may be rejected. No photo needed for infants. Min 20 KB. | ✅ |
+| **運転免許証 (driver's licence)** | Photo print | 3.0 × 2.4 cm (30×24 mm; 300 dpi ≈ 354×283 px) | — | Within 6 months; no hat; front; upper body above chest; no background; top margin ~3 mm; name/date on the back. Police usually photograph you on site (submitted photo is optional). Overseas licence attachment: 45×35 mm. | ✅ |
+| **パスポート (passport)** (外務省) | Colour or B&W photo | 4.5 × 3.5 cm; head 34±2 mm (32–36 mm); top margin 2–6 mm; side margin ≥2 mm; 300 dpi ≈ 413×531 px | — | Within 6 months; no hat; front; white bg recommended; no mirroring (selfie flip rejected). | ✅ |
+| **在留カード (residence card)** (出入国在留管理庁) | Photo print; online .jpg/.jpeg | 4 × 3 cm; online 4:3 vertical, ≥200 dpi recommended (e.g. 600×800 px) | — | Within 6 months; only the applicant; no hat; front; no background/shadows; no alteration; name on the back. Online attachments total ≤25 MB. | ✅ |
+| **e-Tax 添付書類 (tax attachments)** (国税庁) | PDF only (no Word/Excel) | — | ≤136 files and **PDF total 14.0 MB** per transmission | Up to 11 transmissions (1 sync + 10 from the message box) = 1,496 files / 154.0 MB. Over the limit → error `HUBH172E`. Consolidate per item into one PDF. Password-protected PDFs are not accepted. | ✅ |
+| **確定申告 スキャンPDF** | PDF | ≥200 dpi equivalent; ≥256 grayscale levels; legible; no password | — | Grayscale scans allowed since 2025-04-01 (colour still accepted). Don't alter content — only convert. | ✅ |
+| **在留申請オンライン (online residence application)** | PDF / .jpg/.jpeg (photo) | Photo: 4:3, ≥200 dpi recommended; per-file pixel/size caps not confirmed | **Total attachments ≤25 MB** | Within 6 months; no hat; front; no background; password-protected PDFs not accepted. | ⚠️ |
+| **確定申告 領収書 (receipts → PDF)** | PDF | ≥200 dpi, ≥256 levels, no password | ≤14.0 MB / ≤136 files per transmission | iPhone/Android camera photos can be converted to PDF (official 作成要領). Split files by purpose (medical deduction, etc.). | ✅ |
+
+---
+
+## Common pitfalls
+
+1. **Minimum size limits.** India (SSC, NEET, IBPS, CTET, HTET, TNEA…), Japan (マイナンバー online = 20 KB), the UK passport (50 KB) and Canada's digital passport photo (200 KB) all reject files that are *too small*. Compression only lowers size — if you're under the minimum, export at more pixels or higher quality.
+2. **Live photo capture.** SSC 2026 (CGL/CHSL) and NTA exams (NEET, JEE Main, CUET, UGC-NET) take the photo inside the application module. Don't prepare a photo file unless the notice asks for one.
+3. **Never "remove the background" on an ID photo.** Passport, visa, OCI, Canada passport, マイナンバー and 在留カード rules all require an *unaltered* photo; background removal or retouching is a rejection ground. Re-shoot against the required background.
+4. **cm-only notices have no official pixel rule.** CTET, NEET, JEE Main and several Japanese forms state cm only. Pixel values like 354×472 (3×4 cm @300 DPI) are conversions, not official requirements.
+5. **Pixel and KB limits differ even for the "same" photo size.** 3.5×4.5 cm is 137×177 px for national civil service, 413×531 px for passport/TOPIK, and 100 KB for local civil service. Use the exact numbers asked for.
+6. **Password-protected PDFs.** e-Tax, Hometax, KONEPS and most portals do not accept encrypted PDFs. Open the PDF in a reader and save/print a clean copy first.
+7. **PDF compression is not magic.** Scanned-image PDFs shrink well; text-based PDFs shrink little. Always check the result size, and if it is still over the limit, split by size.
+8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. Browser tools do not write DPI metadata — use an editor that can set DPI when a portal requires it.
+9. **DV-2027 was not published as of 2026-12-20.** Don't trust dates or forms from older DV years; check dvprogram.state.gov.
+10. **Upload screen wins.** Where this guide, a secondary site, and the portal's upload screen disagree, the portal is the final word.
+
+---
+
+## Machine-readable specs
+
+| File | Scope | Specs |
+|---|---|---|
+| [`specs/india.json`](specs/india.json) | SSC, NEET, JEE Main, IBPS, PAN (Protean/UTIITSL), Passport Seva, UPSC, GATE, CTET, CUET, UGC/CSIR NET, RRB, HTET, OCI, India e-Visa, IGNOU, DU, TNEA | 50 |
+| [`specs/korea.json`](specs/korea.json) | National/local civil service, TOEIC, Korean History exam, 반명함, 검정고시, TOPIK, 주민등록증, university application, KORCHAM, KONEPS, Hometax | 12 |
+| [`specs/global.json`](specs/global.json) | DS-160, US passport (print + online renewal), DV Lottery, UK passport (digital + print), Schengen, Canada passport (print + digital), LinkedIn, Discord, Gmail | 16 |
+| [`specs/japan.json`](specs/japan.json) | 履歴書 (print + data), マイナンバーカード (print + online), 運転免許証, パスポート, 在留カード, e-Tax attachments, 確定申告 scan, 在留申請オンライン, 領収書 | 11 |
+
+**Schema (per spec object):**
+
+```jsonc
+{
+  "id": "IN-01-signature",
+  "exam": "SSC CGL 2026 / SSC CHSL 2026",
+  "authority": "Staff Selection Commission (SSC)",
+  "document": "Signature",
+  "format": "JPEG/JPG",
+  "dimensions": { "width_px": null, "height_px": null, "width_cm": 6.0, "height_cm": 2.0, "note": "…" },
+  "file_size": { "min": 10, "min_unit": "KB", "max": 20, "max_unit": "KB" },
+  "background": null,
+  "taken_within_months": null,
+  "requirements": ["…"],
+  "note": "…",
+  "verified": true,
+  "verified_date": "2026-12-20",
+  "sources": ["SSC CGL 2026 Notice PDF (ssc.gov.in, 2026-05-21)"],
+  "pixbori_tools": ["https://pixbori.com/en/compress-image/"]
+}
+```
+
+- `verified` is `false` whenever sources conflict or the figure comes from an older or secondary source (the same rows carry ⚠️ in the tables).
+- `file_size.min` is the **minimum** allowed size in the given unit; `null` means no minimum is stated.
+- Fields that don't apply are omitted or `null` (e.g. `dimensions` is `null` for PDF-only specs).
+
+Validate locally with `python3 -m json.tool specs/india.json`.
+
+---
+
+## Free browser-local tools (PixBori)
+
+The tables above tell you the target numbers. [PixBori](https://pixbori.com/) is a free set of **browser-local** file tools that does the editing on your device — files are processed in the browser and are not uploaded to a server.
+
+| Task | English | 한국어 | 日本語 |
+|---|---|---|---|
+| Resize to exact pixels | [resize-images](https://pixbori.com/en/resize-images/) | [resize-images](https://pixbori.com/ko/resize-images/) | [resize-images](https://pixbori.com/ja/resize-images/) |
+| Crop to an aspect ratio | [crop-images](https://pixbori.com/en/crop-images/) | [crop-images](https://pixbori.com/ko/crop-images/) | [crop-images](https://pixbori.com/ja/crop-images/) |
+| Compress an image to a target KB (custom KB input) | [compress-image](https://pixbori.com/en/compress-image/) | [compress-image](https://pixbori.com/ko/compress-image/) | [compress-image](https://pixbori.com/ja/compress-image/) |
+| Image size presets (100 / 200 / 500 KB) | [compress-image-to-100kb](https://pixbori.com/en/compress-image-to-100kb/) | [100kb](https://pixbori.com/ko/compress-image-to-100kb/) | [100kb](https://pixbori.com/ja/compress-image-to-100kb/) |
+| Passport photo crop (3.5×4.5 → 413×531, US 600×600 presets) | [passport-photo](https://pixbori.com/en/passport-photo/) | [passport-photo](https://pixbori.com/ko/passport-photo/) | [passport-photo](https://pixbori.com/ja/passport-photo/) |
+| Signature resizer | [signature-resizer](https://pixbori.com/en/signature-resizer/) · [photo-signature-resizer](https://pixbori.com/en/photo-signature-resizer/) | — | — |
+| HEIC → JPG | [heic-to-jpg](https://pixbori.com/en/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ko/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ja/heic-to-jpg/) |
+| Grayscale image (scans) | [grayscale-image](https://pixbori.com/en/grayscale-image/) | [grayscale-image](https://pixbori.com/ko/grayscale-image/) | [grayscale-image](https://pixbori.com/ja/grayscale-image/) |
+| Convert images (PNG/WebP/etc.) | [convert-images](https://pixbori.com/en/convert-images/) | [convert-images](https://pixbori.com/ko/convert-images/) | [convert-images](https://pixbori.com/ja/convert-images/) |
+| Compress PDF (3 strength levels) | [compress-pdf](https://pixbori.com/en/compress-pdf/) | [compress-pdf](https://pixbori.com/ko/compress-pdf/) | [compress-pdf](https://pixbori.com/ja/compress-pdf/) |
+| Split PDF by size | [split-pdf-by-size](https://pixbori.com/en/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ko/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ja/split-pdf-by-size/) |
+| Photos → PDF | [jpg-to-pdf](https://pixbori.com/en/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ko/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ja/jpg-to-pdf/) |
+| Merge photos and PDFs | [merge-images-pdf](https://pixbori.com/en/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ko/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ja/merge-images-pdf/) |
+| PDF → JPG | [pdf-to-jpg](https://pixbori.com/en/pdf-to-jpg/) | [pdf-to-jpg](https://pixbori.com/ko/pdf-to-jpg/) | [pdf-to-jpg](https://pixbori.com/ja/pdf-to-jpg/) |
+| Organize PDF (remove/reorder pages) | [organize-pdf](https://pixbori.com/en/organize-pdf/) | [organize-pdf](https://pixbori.com/ko/organize-pdf/) | [organize-pdf](https://pixbori.com/ja/organize-pdf/) |
+| File size check guide | — | [file-size-guide](https://pixbori.com/ko/file-size-guide/) | — |
+| Photo editor (crop, adjust, mosaic) | — | [image-editor](https://pixbori.com/ko/image-editor/) | — |
+
+**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB](https://pixbori.com/en/compress-pdf-to-200kb/) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB](https://pixbori.com/en/compress-pdf-to-2mb/); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
+
+**Full guides on PixBori (live):** [SSC signature resize — 6×2 cm, 10–20 KB](https://pixbori.com/en/ssc-photo-signature-size/) · [IBPS photo, signature, thumb & declaration resizer](https://pixbori.com/en/ibps-photo-signature-size/).
+
+### Honest limitations of these tools
+
+- **Compression only lowers size.** None of the tools can increase a file to meet a minimum KB — export at larger pixels or higher quality instead.
+- **PDF compression has 3 strength levels only** (mild / balanced / strong) — there is no "target MB" input and no automatic "fit to 5 MB". Check the result size; if it's still over, split the PDF by size.
+- **Encrypted PDFs can't be opened.** Remove the password in a PDF reader first (print → save as PDF), then compress.
+- **No DPI metadata writing.** If a portal checks the DPI tag (100/200/300/600), save it from an editor that can set DPI.
+- **No background removal for ID photos** — official rules require unaltered photos.
+- **No file renaming** — rename the output to the name the portal requires (e.g. UPSC's `board_certificate`).
+
+---
+
+## Sources and verification
+
+Every figure was checked on **20 December 2026 (KST)** against official notices, official FAQs and — where the official page is a PDF or portal behind a form — against compilations that directly cross-checked those official documents. Per-item sources are in the `sources` array of each JSON spec.
+
+| Group | Primary sources |
+|---|---|
+| India — exams | ssc.gov.in (CGL 2026, CHSL 2026) · nta.gov.in (NEET UG, JEE Main, CUET UG, UGC-NET, CSIR-UGC NET bulletins) · ibpsreg.ibps.in (Annexure III) · cdnbbsr.s3waas.gov.in (CBSE CTET Sept 2026) · rrbapply.gov.in · bseh.org.in (HTET-2026) · upsc.gov.in · gate.iitg.ac.in / GOAPS |
+| India — services | uti.mypancenter.com / Protean PAN guidelines · Passport Seva upload instructions (2026) · ociservices.gov.in · indianvisaonline.gov.in · ignou.ac.in · DU admission portal · tneaonline.org |
+| Korea | 국가공무원 채용시스템 안내·FAQ · local.gosi.go.kr · 경기도교육청 제2026-87호 / 충남 제2026-2호 / 울산 제2026-130호 · exam.toeic.co.kr · historyexam.go.kr · 진학어플라이·유웨이어플라이 FAQ · 서울 제2026-256호 / 경남 제2026-199호 / 경기 제2026-248호 · 110.go.kr · mois.go.kr · license.korcham.net · NIA / g2b 공고문 · 홈택스 매뉴얼 (2019) |
+| US & Global | travel.state.gov (Photo Requirements, Digital Image Requirements, Passport photos, Online renewal, DV instructions) · GOV.UK + HM Passport Office Photo standards v51.0 · German VFS / Spanish consulate / French visa / Italian visa centre guidance · Canada.ca Passport photo requirements · LinkedIn Help · Discord Support & Developer Docs · Gmail Help + Google Workspace Updates |
+| Japan | 厚生労働省 履歴書様式例 · R-agent / Mynavi / Rikunavi NEXT / Machi Photos · 中央区·釧路市·大津市·小田原市 FAQ · 警視庁 申請用写真のご案内 · 外務省 パスポート申請用写真の規格 · 出入国在留管理庁 提出写真の規格 · 国税庁 e-Tax 添付書類のイメージデータによる提出について |
+
+### Known conflicts and unverified items
+
+- **NEET 2026 thumb impression** — bulletin says both 10–200 KB and 50–300 KB; use 50–200 KB.
+- **SSC 2026 signature width** — Notice §9.6 (~6.0 cm) vs Annexure-IV (~4.0 cm).
+- **UPSC, IGNOU, DU, TNEA** — checked 2026-12-18 against FAQ/portal guidance; re-confirm with the current year's notification.
+- **GATE, RRB, OCI, India e-Visa** — sources conflict; the upload screen wins (marked ⚠️).
+- **Korea 주민등록증 (정부24)** and **Hometax** — file numbers come from secondary sources or a 2019 manual; unconfirmed.
+- **Japan 在留申請オンライン** — per-file pixel/size caps were not confirmed in the official Q&A.
+- **DV-2027** — instructions not published as of 2026-12-20.
+
+Corrections with an official source link are welcome — please open an issue.
+
+---
+
+## License
+
+[MIT](LICENSE) © 2026 Lozii256

@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "country": "Japan",
+    "region_iso": "JP",
+    "language": "ja",
+    "last_verified": "2026-12-20",
+    "verification_rule": "verified=true means the values were checked on 2026-12-20 against the official notice/guideline (or a compilation that directly cross-checked it). verified=false means sources conflict or the value comes from an older or secondary source — confirm on the official portal before applying.",
+    "disclaimer": "規格は制度・申請先ごとに異なります。最終的な基準は申請先の案内・アップロード画面の表示を優先してください。合格・承認を保証するものではありません。",
+    "official_sources": [
+      "厚生労働省 履歴書様式例",
+      "R-agent, Mynavi 転職, Rikunavi NEXT, Machi Photos (履歴書写真のデジタル基準, 2026)",
+      "地方公共団体（中央区・釧路市・大津市・小田原市 等）FAQ、J-LIS FAQ",
+      "警視庁 申請用写真及び持参写真のご案内 (2025-11-17), 愛知県警, 長野県警, 兵庫県警, 岡山県警察",
+      "外務省 パスポート申請用写真の規格 (2026-10-22), 大阪府, 埼玉県, 神奈川県",
+      "出入国在留管理庁 提出写真の規格 (moj.go.jp), 在留申請オンラインシステム Q&A",
+      "国税庁 e-Tax 添付書類のイメージデータによる提出について, FAQ 04・20・相続税24"
+    ],
+    "tool_home": "https://pixbori.com/ja/"
+  },
+  "specs": [
+    {
+      "id": "JP-01",
+      "exam": "履歴書 (resume photo)",
+      "authority": "厚生労働省 履歴書様式例 / 就職サイト各種",
+      "document": "履歴書写真",
+      "format": "JPG / PNG (digital); 印刷写真も可",
+      "dimensions": {
+        "width_mm": 30,
+        "height_mm": 40,
+        "width_px": 420,
+        "height_px": 560,
+        "ratio": "4:3 (縦:横)",
+        "note": "縦40 mm×横30 mm（応募先の履歴書により縦36–40 mm×横24–30 mm）。デジタル提出は4:3、560×420 px または 600×450 px が推奨。"
+      },
+      "file_size": {"min": null, "min_unit": "MB", "max": 2, "max_unit": "MB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "法令上の規定なし（様式例の写真欄寸法は空欄、旧JISは36–40×24–30 mm）",
+        "デジタル: JPG/PNG、4:3、2 MB以内",
+        "印刷時は 100% の大きさで印刷"
+      ],
+      "note": "応募先の履歴書の写真欄（36–40×24–30 mm）に合わせてください。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "厚生労働省 履歴書様式例",
+        "R-agent (2026-09-28)",
+        "Mynavi 転職 (2026-09-07)",
+        "Rikunavi NEXT (2026-11-18)",
+        "Machi Photos (2026-11-04)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/passport-photo/",
+        "https://pixbori.com/ja/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "JP-02",
+      "exam": "履歴書写真データ (web resume upload)",
+      "authority": "就職サイト・応募フォーム各社",
+      "document": "履歴書写真データ",
+      "format": "JPG/JPEG or PNG",
+      "dimensions": {
+        "width_px": 420,
+        "height_px": 560,
+        "ratio": "4:3 (縦:横)",
+        "note": "4:3、560×420 px または 600×450 px 推奨。"
+      },
+      "file_size": {"min": null, "min_unit": "MB", "max": 2, "max_unit": "MB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["4:3 (vertical)", "JPG(JPEG) または PNG", "2 MB以内"],
+      "note": "応募先のフォームの案内を優先。履歴書の用紙写真欄の寸法とデジタル比率は別のものです。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["R-agent (2026-09-28)", "Rikunavi NEXT (2026-11-18)", "Mynavi (2026-09-07)", "Machi Photos (2026-11-04)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "JP-03-print",
+      "exam": "マイナンバーカード (individual number card — print)",
+      "authority": "地方公共団体 / J-LIS",
+      "document": "顔写真（印刷）",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 35,
+        "height_mm": 45,
+        "note": "縦4.5 cm×横3.5 cm。カードには 2.75×2.20 cm に縮小して印刷。"
+      },
+      "file_size": null,
+      "background": "なし（無背景）",
+      "taken_within_months": 6,
+      "requirements": [
+        "6か月以内に撮影",
+        "正面・無帽・無背景、明るく鮮明",
+        "裏面に氏名・生年月日を記入"
+      ],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["中央区・釧路市・大津市・小田原市 FAQ", "J-LIS FAQ"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/passport-photo/"
+      ]
+    },
+    {
+      "id": "JP-03-online",
+      "exam": "マイナンバーカード (online application)",
+      "authority": "地方公共団体 / J-LIS",
+      "document": "顔写真データ",
+      "format": "JPEG (.jpg)",
+      "dimensions": {
+        "width_px_range": [480, 6000],
+        "height_px_range": [480, 6000],
+        "ratio": "7:9 (35×45 mm)",
+        "note": "幅480–6000 px × 高さ480–6000 px。J-LIS基準: 頭頂から顎まで34±2 mm、上の余白4±2 mm。"
+      },
+      "file_size": {"min": 20, "min_unit": "KB", "max": 7, "max_unit": "MB"},
+      "background": "なし（無背景）",
+      "taken_within_months": 6,
+      "requirements": [
+        "JPEG、RGBカラー（CMYK不可）",
+        "20 KB–7 MB",
+        "正面・無帽・無背景",
+        "加工（合成・補正）した写真は拒否される場合あり",
+        "乳幼児は写真不要"
+      ],
+      "note": "HEICはJPEGに変換してから。背景除去・補正はしないでください。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["中央区・釧路市・大津市・小田原市 FAQ", "J-LIS FAQ を引用した Foto35 (2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/heic-to-jpg/",
+        "https://pixbori.com/ja/convert-images/"
+      ]
+    },
+    {
+      "id": "JP-04",
+      "exam": "運転免許証 (driver's licence application photo)",
+      "authority": "警察庁 / 都道府県警察",
+      "document": "申請用写真",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 24,
+        "height_mm": 30,
+        "width_px": 283,
+        "height_px": 354,
+        "ratio": "4:5",
+        "note": "縦3.0 cm×横2.4 cm（30×24 mm）。300 dpi換算で約354×283 px。上の余白約3 mm。"
+      },
+      "file_size": null,
+      "background": "なし（無背景）",
+      "taken_within_months": 6,
+      "requirements": [
+        "申請前6か月以内に撮影",
+        "無帽・正面・上半身（胸から上）・無背景",
+        "裏面に氏名・撮影年月日を記入",
+        "更新時は係員が撮影（持参写真は希望者のみ）"
+      ],
+      "note": "海外運転免許証申請の添付写真は45×35 mm（別規格）。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["警視庁 申請用写真及び持参写真のご案内 (2025-11-17)", "愛知県警", "長野県警", "兵庫県警", "岡山県警察 (2025-03-24)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/grayscale-image/"
+      ]
+    },
+    {
+      "id": "JP-05",
+      "exam": "パスポート (Japanese passport)",
+      "authority": "外務省 / 都道府県",
+      "document": "申請用写真",
+      "format": "Colour or B&W photo",
+      "dimensions": {
+        "width_mm": 35,
+        "height_mm": 45,
+        "width_px": 413,
+        "height_px": 531,
+        "ratio": "7:9",
+        "note": "縦45 mm×横35 mm（枠なし）。頭頂から顎まで34±2 mm（32–36 mm）、上余白2–6 mm、左右余白2 mm以上。300 dpi換算 413×531 px。"
+      },
+      "file_size": null,
+      "background": "無背景（白推奨）",
+      "taken_within_months": 6,
+      "requirements": [
+        "申請日前6か月以内に撮影",
+        "無帽・正面・無背景（白推奨）",
+        "カラー・白黒どちらも可",
+        "左右反転は不可"
+      ],
+      "note": "自撮りの左右反転は不可。既存の /ja/passport-photo/ ページと相互に確認してください。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["外務省 パスポート申請用写真の規格 (2026-10-22)", "大阪府 (2025-03-17)", "埼玉県 (2026-07-01)", "神奈川県 (2026-04-28)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/passport-photo/",
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/"
+      ]
+    },
+    {
+      "id": "JP-06",
+      "exam": "在留カード (residence card) / 在留申請",
+      "authority": "出入国在留管理庁",
+      "document": "提出写真",
+      "format": "Photo print; online .jpg/.jpeg",
+      "dimensions": {
+        "width_mm": 30,
+        "height_mm": 40,
+        "width_px": 600,
+        "height_px": 800,
+        "ratio": "3:4 (4:3 vertical)",
+        "note": "縦4 cm×横3 cm。オンラインは縦横比4:3、解像度200 dpi以上推奨（例: 600×800 px）。"
+      },
+      "file_size": null,
+      "background": "なし（影も不可）",
+      "taken_within_months": 6,
+      "requirements": [
+        "申請日前6か月以内に撮影",
+        "本人のみ・無帽・正面・無背景（影を含め不可）・鮮明",
+        "裏面に氏名",
+        "加工（目を大きく・美白など）は不適当"
+      ],
+      "note": "オンライン添付は合計25 MB以下（JP-09参照）。スマートフォン写真は3:4や9:16のため、4:3縦にクロップが必要。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["出入国在留管理庁 提出写真の規格 (moj.go.jp)", "行政書士整理 (2026-11-29, 2026-09-01 施行規則6条の2)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/crop-images/",
+        "https://pixbori.com/ja/resize-images/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "JP-07",
+      "exam": "e-Tax 添付書類 (tax return attachment PDFs)",
+      "authority": "国税庁 e-Tax",
+      "document": "添付書類 PDF",
+      "format": "PDF only (Word/Excel not accepted)",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 14, "max_unit": "MB", "note": "1回の送信で PDF 合計 14.0 MB 以内・136ファイル以内。"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "PDFのみ（Word・Excel不可）",
+        "1送信あたり最大136ファイル、PDF合計14.0 MB以内",
+        "同時送信1回＋メッセージボックスから10回＝最大11回送信で1,496ファイル・154.0 MBまで",
+        "超過時はエラー HUBH172E「添付書類（PDF）データの容量が規定値を超えています」",
+        "項目ごとに複数の添付を1つのPDFにまとめて提出するのが望ましい",
+        "パスワード付きPDFは受け付けられない"
+      ],
+      "note": "合計容量の基準です。まとめる → 不要ページ削除 → スキャン本を圧縮 → それでも超過なら14 MB基準で分割、の順に。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["国税庁 e-Tax 添付書類のイメージデータによる提出について", "FAQ 04・20・相続税24 (2025-08-01更新)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/merge-images-pdf/",
+        "https://pixbori.com/ja/compress-pdf/",
+        "https://pixbori.com/ja/split-pdf-by-size/",
+        "https://pixbori.com/ja/organize-pdf/",
+        "https://pixbori.com/ja/pdf-to-jpg/",
+        "https://pixbori.com/ja/jpg-to-pdf/"
+      ]
+    },
+    {
+      "id": "JP-08",
+      "exam": "確定申告 スキャンPDF (scanned PDF for e-Tax)",
+      "authority": "国税庁 e-Tax",
+      "document": "スキャンPDF",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": null,
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "解像度200 dpi相当以上",
+        "白から黒までの256階調（グレースケール）以上",
+        "目視で内容が確認できること",
+        "パスワード未設定",
+        "2025-04-01からグレースケールのスキャンも可能（カラーも引き続き可）"
+      ],
+      "note": "スマートフォン撮影時は影・傾きに注意。PDFは変換のみで内容を書き換えない。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["国税庁 e-Tax 添付書類のイメージデータによる提出について・イメージデータQA"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/jpg-to-pdf/",
+        "https://pixbori.com/ja/merge-images-pdf/",
+        "https://pixbori.com/ja/compress-pdf/",
+        "https://pixbori.com/ja/grayscale-image/",
+        "https://pixbori.com/ja/organize-pdf/"
+      ]
+    },
+    {
+      "id": "JP-09",
+      "exam": "在留申請オンラインシステム (online residence application)",
+      "authority": "出入国在留管理庁",
+      "document": "添付資料・写真",
+      "format": "PDF / .jpg/.jpeg (photo)",
+      "dimensions": {
+        "ratio": "4:3 (photo)",
+        "note": "写真は4:3、200 dpi以上推奨。ファイル1件あたりの画素数・容量上限はQ&A本文で確認できず（未確認）。"
+      },
+      "file_size": {"min": null, "min_unit": "MB", "max": 25, "max_unit": "MB", "note": "添付資料の合計 25 MB以下。"},
+      "background": "なし（写真は無背景）",
+      "taken_within_months": 6,
+      "requirements": ["添付資料の合計25 MB以下", "写真は .jpg/.jpeg、4:3、200 dpi以上推奨、6か月以内・無帽・正面・無背景", "パスワード付きPDF不可"],
+      "note": "ファイルごとの上限は未確認。書類ごとに分けて提出すると審査が早いとの実務案内あり。",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["出入国在留管理庁 オンライン申請 Q&A を引用した行政書士整理 (2026-11-29, 2026-07-21)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/compress-pdf/",
+        "https://pixbori.com/ja/split-pdf-by-size/",
+        "https://pixbori.com/ja/merge-images-pdf/",
+        "https://pixbori.com/ja/compress-image/",
+        "https://pixbori.com/ja/crop-images/"
+      ]
+    },
+    {
+      "id": "JP-10",
+      "exam": "確定申告 領収書 (receipts → PDF)",
+      "authority": "国税庁 e-Tax",
+      "document": "領収書の画像データ（PDF）",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 14, "max_unit": "MB", "note": "1送信あたり PDF 合計 14.0 MB・136ファイル以内。"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "iPhone/Android のカメラで撮った写真をPDFに変換して添付可能（国税庁の作成要領）",
+        "解像度200 dpi相当以上、256階調以上、パスワードなし"
+      ],
+      "note": "医療費控除・小規模企業共済など目的別にファイルを分けると整理しやすい。撮った写真はブラウザ内で処理され保存されません。",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["国税庁 e-Tax 添付書類のイメージデータによる提出について（iPhone/Android 作成要領）", "FAQ 04"],
+      "pixbori_tools": [
+        "https://pixbori.com/ja/jpg-to-pdf/",
+        "https://pixbori.com/ja/merge-images-pdf/",
+        "https://pixbori.com/ja/compress-pdf/",
+        "https://pixbori.com/ja/split-pdf-by-size/",
+        "https://pixbori.com/ja/organize-pdf/"
+      ]
+    }
+  ]
+}

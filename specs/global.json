@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "country": "United States & Global",
+    "region_iso": "US / INT",
+    "language": "en",
+    "last_verified": "2026-12-20",
+    "verification_rule": "verified=true means the values were checked on 2026-12-20 against the official notice/guideline (or a compilation that directly cross-checked it). verified=false means sources conflict or the value comes from an older or secondary source — confirm on the official portal before applying.",
+    "disclaimer": "Visa, passport and platform rules change without notice. Verify against the official source or the upload screen before submitting. No guarantee of acceptance is implied.",
+    "official_sources": [
+      "travel.state.gov — Photo Requirements, Digital Image Requirements, Passport photos (updated 2026-03-24), Upload a digital photo for online renewal (updated 2026-05-04), DV Program instructions",
+      "GOV.UK — Get a passport photo: Digital photos; HM Passport Office Photo standards v51.0 (2026-01-19)",
+      "German VFS biometric photo guidance PDF; Spanish consulate photo guidance PDF; French visa photo guidance; Italian visa centre PDF (Schengen)",
+      "Canada.ca — Passport photo requirements (updated 2026-02-06; digital specs checked 2026-11-25)",
+      "LinkedIn Help — Add or change the cover image on your profile (updated 2026-10-20), Add or change profile photo",
+      "Discord Support — Sticker FAQ, Emoji tips; Discord Developer Docs",
+      "Gmail Help — Send attachments with your Gmail message; Google Workspace Updates (2026-02-24)"
+    ],
+    "tool_home": "https://pixbori.com/en/"
+  },
+  "specs": [
+    {
+      "id": "GL-01",
+      "exam": "US visa DS-160",
+      "authority": "U.S. Department of State",
+      "document": "Digital photo",
+      "format": "JPEG only",
+      "dimensions": {
+        "width_px_range": [600, 1200],
+        "height_px_range": [600, 1200],
+        "ratio": "1:1 (square)",
+        "note": "600×600 px minimum to 1200×1200 px maximum. At 600×600: head height 300–414 px (50–69%), eye level from bottom 336–414 px (56–69%)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 240, "max_unit": "KB", "note": "Max 240 KB. Compression ratio must be no more than 20:1 — at 600×600 this can mean roughly 54 KB minimum."},
+      "background": "White / off-white",
+      "taken_within_months": 6,
+      "requirements": [
+        "24-bit sRGB colour",
+        "Head height (chin to crown) 50–69% of the image",
+        "Eye level 56–69% from the bottom",
+        "Neutral expression, mouth closed, front-facing",
+        "No glasses (since 2016-11-01)",
+        "Square, JPEG only"
+      ],
+      "note": "600–800 px is safest: at 1200×1200 the 216–240 KB window is narrow. No background removal or face retouching. Do not confuse with the US passport print spec (same 2×2 in square, different pixel/size rules).",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["travel.state.gov — Photo Requirements / Digital Image Requirements"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/passport-photo/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-200kb/"
+      ]
+    },
+    {
+      "id": "GL-02-print",
+      "exam": "US passport photo (print / DS-82 mail)",
+      "authority": "U.S. Department of State",
+      "document": "Printed photo",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 51,
+        "height_mm": 51,
+        "width_px": 600,
+        "height_px": 600,
+        "ratio": "1:1 (square)",
+        "note": "2×2 in (51×51 mm). At 300 dpi: 600×600 px. Head 1–1 3/8 in (25–35 mm); eye level 1 1/8–1 3/8 in (28–35 mm) from the bottom."
+      },
+      "file_size": null,
+      "background": "White / off-white",
+      "taken_within_months": 6,
+      "requirements": [
+        "Colour photo",
+        "Head 25–35 mm",
+        "Eye level 28–35 mm from the bottom",
+        "No glasses"
+      ],
+      "note": "The print photo is 2×2 in; the DS-160 upload (GL-01) accepts 600–1200 px and ≤240 KB — different rules for the same square shape.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["travel.state.gov — Passport photos (updated 2026-03-24)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/passport-photo/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "GL-02-online-renewal",
+      "exam": "US passport online renewal",
+      "authority": "U.S. Department of State",
+      "document": "Digital photo upload",
+      "format": "JPG/JPEG, PNG, HEIC, HEIF",
+      "dimensions": {
+        "ratio": "1:1 (square)",
+        "note": "2×2 in (51×51 mm) square photo."
+      },
+      "file_size": {"min": 54, "min_unit": "KB", "max": 10, "max_unit": "MB", "note": "54 KB – 10 MB (travel.state.gov online renewal guidance, updated 2026-05-04)."},
+      "background": "White / off-white",
+      "taken_within_months": 6,
+      "requirements": ["Same photo composition as a US passport photo (2×2 in, head 25–35 mm, no glasses)"],
+      "note": "HEIC/HEIF accepted by the portal; convert to JPG if you need to edit or resize.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["travel.state.gov — Upload a digital photo for online renewal (updated 2026-05-04)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/heic-to-jpg/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-03",
+      "exam": "DV Lottery (Diversity Visa)",
+      "authority": "U.S. Department of State — dvprogram.state.gov",
+      "document": "Digital photo",
+      "format": "JPEG (.jpg)",
+      "dimensions": {
+        "width_px": 600,
+        "height_px": 600,
+        "ratio": "1:1 (square)",
+        "note": "Exactly 600×600 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 240, "max_unit": "KB"},
+      "background": "White / off-white",
+      "taken_within_months": 6,
+      "requirements": [
+        "Exactly 600×600 px, JPEG",
+        "24-bit sRGB colour",
+        "Head height 50–69%",
+        "No glasses, front-facing, neutral expression"
+      ],
+      "note": "DV-2027 instructions were not yet published as of 2026-12-20 (schedule affected by court orders/appeals — do not assume dates). Check dvprogram.state.gov before applying; instructions take precedence. Unlike DS-160 (which allows 600–1200 px), DV requires exactly 600×600 px.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["travel.state.gov — Photo Requirements; DV Program instructions"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/passport-photo/",
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-04-digital",
+      "exam": "UK passport (online application — digital photo)",
+      "authority": "HM Passport Office / GOV.UK",
+      "document": "Digital photo",
+      "format": "Digital photo file",
+      "dimensions": {
+        "width_px_range": [600, null],
+        "height_px_range": [750, null],
+        "note": "At least 600 px wide × 750 px high (4:5)."
+      },
+      "file_size": {"min": 50, "min_unit": "KB", "max": 10, "max_unit": "MB"},
+      "background": "Plain light background",
+      "taken_within_months": 1,
+      "requirements": [
+        "Colour, no editing",
+        "Taken in the last month",
+        "Front-facing, mouth closed, eyes open, hair not covering eyes",
+        "Do not crop yourself — hold the camera at arm's length and let the service crop"
+      ],
+      "note": "Minimum 50 KB: a 30 KB photo shrunk for another form will be rejected. Some overseas application PDFs say 50 KB–5 MB; the official online limit is 10 MB.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "GOV.UK — Get a passport photo: Digital photos",
+        "HM Passport Office Photo standards v51.0 (2026-01-19)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-500kb/",
+        "https://pixbori.com/en/passport-photo/"
+      ]
+    },
+    {
+      "id": "GL-04-print",
+      "exam": "UK passport (paper application — printed photo)",
+      "authority": "HM Passport Office / GOV.UK",
+      "document": "Printed photo",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 35,
+        "height_mm": 45,
+        "note": "45 mm (height) × 35 mm (width). Head (crown to chin) 29–34 mm."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": 1,
+      "requirements": ["Head 29–34 mm", "Taken within the last month"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["HM Passport Office Photo standards v51.0 (2026-01-19)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "GL-05",
+      "exam": "Schengen visa",
+      "authority": "Schengen consulates (EU member states)",
+      "document": "Printed photo",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 35,
+        "height_mm": 45,
+        "note": "35 mm (width) × 45 mm (height). Face 70–80% = 32–36 mm chin to crown. Children under 9: 50–80% (22–36 mm). Spain rejects only below 27 mm or above 40 mm."
+      },
+      "file_size": null,
+      "background": "Light plain background / white (ideal: neutral grey)",
+      "taken_within_months": 6,
+      "requirements": [
+        "2 identical photos",
+        "Colour (black-and-white accepted in some cases)",
+        "Neutral expression, mouth closed, front-facing",
+        "No shadow, reflection or red-eye",
+        "No head covering (religious exception)"
+      ],
+      "note": "Photo must be unaltered — no background removal or retouching. Print at 100% scale.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "German VFS biometric photo guidance PDF",
+        "Spanish consulate photo guidance PDF",
+        "French visa photo guidance",
+        "Italian visa centre PDF"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/passport-photo/",
+        "https://pixbori.com/en/compress-image-to-500kb/"
+      ]
+    },
+    {
+      "id": "GL-06-print",
+      "exam": "Canada passport (in-person / mail — printed photo)",
+      "authority": "Government of Canada — Immigration, Refugees and Citizenship Canada",
+      "document": "Printed photo",
+      "format": "Photo print",
+      "dimensions": {
+        "width_mm": 50,
+        "height_mm": 70,
+        "width_px": 591,
+        "height_px": 827,
+        "ratio": "5:7",
+        "note": "50 mm wide × 70 mm high. Face (chin to crown) 31–36 mm. At 300 dpi ≈ 591×827 px."
+      },
+      "file_size": null,
+      "background": "White / light",
+      "taken_within_months": 6,
+      "requirements": [
+        "2 identical photos",
+        "Neutral expression",
+        "Commercial photographer; no retouching (an official refusal ground)",
+        "Guarantor signs the photo"
+      ],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Canada.ca — Passport photo requirements (updated 2026-02-06)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "GL-06-digital",
+      "exam": "Canada passport (online renewal — digital photo)",
+      "authority": "Government of Canada — Immigration, Refugees and Citizenship Canada",
+      "document": "Digital photo",
+      "format": "JPEG (.jpg/.jpeg)",
+      "dimensions": {
+        "width_px_range": [1200, 3000],
+        "height_px_range": [1800, 4500],
+        "ratio": "2:3 (3:2 portrait)",
+        "note": "Minimum 1,200×1,800 px to maximum 3,000×4,500 px. Chin to crown 45–50% of the height."
+      },
+      "file_size": {"min": 200, "min_unit": "KB", "max": 5, "max_unit": "MB"},
+      "background": "White / light",
+      "taken_within_months": 6,
+      "requirements": ["Original camera file, unedited"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Canada.ca — Passport photo requirements (digital specifications checked 2026-11-25)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-07",
+      "exam": "LinkedIn profile photo",
+      "authority": "LinkedIn",
+      "document": "Profile photo",
+      "format": "JPG or PNG (not GIF)",
+      "dimensions": {
+        "width_px_range": [400, 7680],
+        "height_px_range": [400, 4320],
+        "ratio": "1:1 recommended",
+        "note": "At least 400×400 px; maximum 7,680×4,320 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 8, "max_unit": "MB", "note": "Under 8 MB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "JPG or PNG (GIF not supported)",
+        "Circular crop — face about 60% of the frame"
+      ],
+      "note": "A 48 MP phone photo (8000×6000) exceeds 7,680×4,320 and may be rejected — resize it. Convert HEIC to JPG first.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["LinkedIn Help — Add or change profile photo; Photo won't upload"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/heic-to-jpg/",
+        "https://pixbori.com/en/convert-images/"
+      ]
+    },
+    {
+      "id": "GL-08",
+      "exam": "LinkedIn profile banner (cover image)",
+      "authority": "LinkedIn",
+      "document": "Profile cover image",
+      "format": "JPG or PNG",
+      "dimensions": {
+        "width_px": 1584,
+        "height_px": 396,
+        "ratio": "4:1",
+        "note": "1584×396 px recommended. Company Page cover: 1,512×256 px (separate)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 8, "max_unit": "MB", "note": "Under 8 MB."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "4:1 aspect ratio",
+        "Keep text in the right two-thirds — mobile shows the centre and the profile photo overlaps the bottom-left"
+      ],
+      "note": "Company Page cover images use a different size: 1,512×256 px, 3 MB max.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["LinkedIn Help — Add or change the cover image on your profile (updated 2026-10-20)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-08-company",
+      "exam": "LinkedIn Company Page cover image",
+      "authority": "LinkedIn",
+      "document": "Company Page cover",
+      "format": "JPG or PNG",
+      "dimensions": {
+        "width_px": 1512,
+        "height_px": 256,
+        "note": "1,512×256 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 3, "max_unit": "MB"},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Company Page cover (separate from the personal profile banner)"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["LinkedIn Help — cover image guidance"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/"
+      ]
+    },
+    {
+      "id": "GL-09-emoji",
+      "exam": "Discord custom emoji",
+      "authority": "Discord",
+      "document": "Custom emoji",
+      "format": "JPEG, PNG, GIF, WEBP",
+      "dimensions": {
+        "width_px": 128,
+        "height_px": 128,
+        "note": "Up to 128×128 px; displayed at 32×32."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 256, "max_unit": "KB", "note": "Under 256 KB."},
+      "background": "Transparent PNG if transparency is needed",
+      "taken_within_months": null,
+      "requirements": ["GIF may be animated", "Animated emoji slots depend on server boost tier"],
+      "note": "Check that compression keeps transparency if you upload a transparent PNG.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Discord Support — Emoji FAQ and tips; Discord Developer Docs"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/video-to-gif/",
+        "https://pixbori.com/en/convert-images/"
+      ]
+    },
+    {
+      "id": "GL-09-sticker",
+      "exam": "Discord sticker",
+      "authority": "Discord",
+      "document": "Sticker",
+      "format": "PNG (static) / APNG (animated)",
+      "dimensions": {
+        "width_px": 320,
+        "height_px": 320,
+        "note": "Exactly 320×320 px; displayed at 160×160."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 512, "max_unit": "KB"},
+      "background": "Transparent PNG recommended",
+      "taken_within_months": null,
+      "requirements": ["Exactly 320×320 px", "Sticker slots depend on server boost tier"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Discord Support — Sticker FAQ; Tips for Sticker Creators"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-09-server-icon",
+      "exam": "Discord server icon",
+      "authority": "Discord",
+      "document": "Server icon",
+      "format": "PNG / JPG",
+      "dimensions": {
+        "width_px": 512,
+        "height_px": 512,
+        "note": "Minimum 128×128 px; 512×512 px recommended (developer docs mention 1024×1024)."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": null,
+      "requirements": ["Circular crop"],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Discord Support / Developer Docs"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/crop-images/",
+        "https://pixbori.com/en/resize-images/",
+        "https://pixbori.com/en/compress-image/"
+      ]
+    },
+    {
+      "id": "GL-10",
+      "exam": "Gmail attachment limit",
+      "authority": "Google — Gmail",
+      "document": "Email attachments",
+      "format": "Any",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "MB", "max": 25, "max_unit": "MB", "note": "Total attachments per message, personal Gmail account. Workspace (Work/School) is set by the admin. Enterprise Plus: up to 50 MB send / 70 MB receive if the admin enables it (from 2026-02)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "Over 25 MB, Gmail automatically switches the attachment to a Google Drive link",
+        "Attachments count toward Google storage"
+      ],
+      "note": "Compress the PDF or image, or split the PDF by size (e.g. split-pdf-by-size with 25 MB). A PDF encrypted with a password cannot be opened by browser tools — unlock it in a reader first.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["Gmail Help — Send attachments with your Gmail message", "Google Workspace Updates (2026-02-24)"],
+      "pixbori_tools": [
+        "https://pixbori.com/en/compress-pdf/",
+        "https://pixbori.com/en/compress-image/",
+        "https://pixbori.com/en/compress-image-to-500kb/",
+        "https://pixbori.com/en/split-pdf-by-size/",
+        "https://pixbori.com/en/compress-video/"
+      ]
+    }
+  ]
+}

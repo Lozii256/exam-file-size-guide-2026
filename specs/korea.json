@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "country": "Korea (Republic of Korea)",
+    "region_iso": "KR",
+    "language": "ko",
+    "last_verified": "2026-12-20",
+    "verification_rule": "verified=true means the values were checked on 2026-12-20 against the official notice/guideline (or an official FAQ) or a directly cross-checked compilation. verified=false means sources conflict or the value comes from an older or secondary source — confirm on the official portal before applying. Upload-screen numbers always take precedence.",
+    "disclaimer": "응시원서·관공서 제출 규격은 공고마다 다릅니다. 접수처 안내와 업로드 화면 숫자가 최종 기준입니다. 이 저장소는 합격을 보장하지 않습니다.",
+    "official_sources": [
+      "국가공무원 채용시스템 응시원서 제출 안내·FAQ",
+      "local.gosi.go.kr 지방자치단체 인터넷원서접수센터 사진등록예시",
+      "경기도교육청 공고 제2026-87호, 충청남도교육청 공고 제2026-2호, 울산광역시교육청 공고 제2026-130호",
+      "exam.toeic.co.kr (YBM) 토익 사진등록 기준, YBM FAQ",
+      "historyexam.go.kr 한국사능력검정시험 FAQ·원서접수 안내",
+      "진학어플라이·유웨이어플라이 고객센터 FAQ",
+      "서울특별시교육청 공고 제2026-256호, 경상남도교육청 공고 제2026-199호, 경기도교육청 공고 제2026-248호, 초·중등교육법 시행규칙 제36조",
+      "110.go.kr 정부민원안내콜센터 FAQ, TOPIK 시행계획 공고(교육부 공고 제2025-317호)",
+      "mois.go.kr 주민등록증, 주민등록법 시행령 제36조",
+      "license.korcham.net 수험자가이드 '사진파일의 규격'·FAQ",
+      "차세대 나라장터 공고문(NIA 2026), e-발주시스템 공고문(g2b 2026)",
+      "홈택스 '결산서류 등 부속서류 제출' 사용자 매뉴얼(2019-03-17)"
+    ],
+    "tool_home": "https://pixbori.com/ko/"
+  },
+  "specs": [
+    {
+      "id": "KR-01",
+      "exam": "국가공무원 응시원서 (national civil service application)",
+      "authority": "국가공무원 채용시스템 (National Civil Service Recruitment System)",
+      "document": "사진 (Photo)",
+      "format": "JPG, PNG",
+      "dimensions": {
+        "width_px": 137,
+        "height_px": 177,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "3.5 cm×4.5 cm (137×177 px) 기준. 137×177은 3.5×4.5 cm를 100 DPI로 환산한 값이며 여권용 413×531과 비율이 같지 않습니다."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 350, "max_unit": "KB", "note": "350 KB '미만' (350,000 bytes). 중증장애인 선발시험은 용량 기준 제외."},
+      "background": "단색 배경 권장",
+      "taken_within_months": 6,
+      "requirements": [
+        "JPG 또는 PNG (업로드는 JPG 권장)",
+        "6개월 이내 촬영, 단색 배경, 이마와 귀를 가리지 않은 사진 (채용시스템 FAQ 권장사항)",
+        "사용 불가: 제복, 90도로 누운 사진, 희미한 사진, 얼굴 일부만 보이는 사진, 상반신 전체로 얼굴이 작은 사진, 신분증을 다시 찍은 사진, 몸을 돌린 사진, 한 방향만 축소해 얼굴이 변형된 사진"
+      ],
+      "note": "여권용 3.5×4.5(413×531, 7:9) 파일을 그대로 올리지 말고 137×177로 내보내세요.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["국가공무원 채용시스템 응시원서 제출 안내·FAQ"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/compress-image-to-500kb/",
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "KR-02",
+      "exam": "지방공무원·교원임용 응시원서 (local civil service & teacher appointment)",
+      "authority": "지방자치단체 인터넷원서접수센터(local.gosi.go.kr) / 각 시도교육청 공고",
+      "document": "사진 (Photo)",
+      "format": "JPG",
+      "dimensions": {
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "해상도 100 DPI 이상, 3.5 cm×4.5 cm."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 100, "max_unit": "KB", "note": "2026년 경기·충남·울산교육청 지방공무원 공고 기준 100 KB 이하."},
+      "background": null,
+      "taken_within_months": 3,
+      "requirements": [
+        "컬러 증명사진, 정면 얼굴 식별 가능",
+        "접수일로부터 3개월 이내 촬영 (2026년 경기도교육청 공고 기준)",
+        "배경 있는 사진·스냅·현상 사진 재촬영 불가",
+        "해상도 100 DPI 이상 — 규격보다 작거나 100 DPI 미만이면 반려"
+      ],
+      "note": "다른 시도 공고는 용량 기준이 다를 수 있으니 공고문의 숫자를 우선하세요. 브라우저 도구는 DPI 메타데이터를 저장하지 않으므로 DPI를 검사하는 화면에서는 DPI 지정 저장이 필요합니다.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "local.gosi.go.kr 사진등록예시",
+        "경기도교육청 공고 제2026-87호",
+        "충청남도교육청 공고 제2026-2호",
+        "울산광역시교육청 공고 제2026-130호 (2026-03-03)"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/compress-image-to-100kb/",
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "KR-03",
+      "exam": "TOEIC / TOEIC Speaking",
+      "authority": "YBM",
+      "document": "사진 (Photo)",
+      "format": "JPG (JPEG) only",
+      "dimensions": {
+        "width_cm": 3.0,
+        "height_cm": 4.0,
+        "note": "3×4 cm. 픽셀 기준은 공식 FAQ에 없음. 300 DPI 환산 시 354×472 px (참고값)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 6, "max_unit": "MB", "note": "6 MB 이하. 구 기준 '500 KB 이하·115×150 px'는 폐기된 값."},
+      "background": "White",
+      "taken_within_months": 6,
+      "requirements": [
+        "JPG(JPEG)만",
+        "6개월 이내 촬영한 천연색 상반신 정면 탈모 사진",
+        "머리 길이(정수리~턱) 3.2–3.6 cm",
+        "두 귀 노출, 어깨까지만, 바탕색 흰색"
+      ],
+      "note": "여권사진(413×531, 7:9)을 그대로 쓰면 머리가 작아집니다. 흰 배경이 아니면 배경 제거 대신 재촬영하세요.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["exam.toeic.co.kr YBM 토익 사진등록 기준", "YBM FAQ"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/heic-to-jpg/",
+        "https://pixbori.com/ko/compress-image/"
+      ]
+    },
+    {
+      "id": "KR-04",
+      "exam": "한국사능력검정시험 (Korean History Proficiency Test)",
+      "authority": "국사편찬위원회",
+      "document": "사진 (Photo)",
+      "format": "JPG or GIF",
+      "dimensions": {
+        "width_px": 120,
+        "height_px": 160,
+        "width_cm": 3.0,
+        "height_cm": 4.0,
+        "note": "권장 크기 가로 120 px×세로 160 px (약 3×4 cm)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 3, "max_unit": "MB", "note": "제81회 응시요강 기준 3 MB 이하 권장 (2차 정리 기준)."},
+      "background": null,
+      "taken_within_months": 6,
+      "requirements": [
+        "JPG 또는 GIF",
+        "6개월 이내 촬영한 탈모 상반신 사진",
+        "시험 당일 10시까지 사진 변경 가능"
+      ],
+      "note": "3:4로 자른 뒤 비율을 유지한 채 축소하면 가로가 120 px이 안 맞을 수 있습니다. 결과가 정확히 120×160인지 확인하세요.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["historyexam.go.kr 한국사능력검정시험 FAQ·원서접수 안내"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "KR-05",
+      "exam": "반명함 3×4 cm (common base size)",
+      "authority": "(법정 기준 없음 — 공고·모집요강 다수)",
+      "document": "사진 (Photo)",
+      "format": "JPG (common)",
+      "dimensions": {
+        "width_cm": 3.0,
+        "height_cm": 4.0,
+        "width_px": 354,
+        "height_px": 472,
+        "ratio": "3:4",
+        "note": "법령·국가 표준 없음. 300 DPI 환산 354×472 px (계산값이지 기관 규정이 아님)."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "공고·모집요강 대부분이 가로 3 cm×세로 4 cm (3:4)",
+        "'반명함'을 3.5×4.5 cm로 적는 공고도 있으니 숫자가 적혀 있으면 숫자를 따를 것",
+        "여권용 3.5×4.5 cm(413×531, 7:9)와 비율이 다름"
+      ],
+      "note": "대학 원서(KR-09), 토익(KR-03), 이력서·사원증의 공통 기반 규격입니다.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["진학어플라이 FAQ", "대학 모집요강·기관 공고 다수"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/image-editor/",
+        "https://pixbori.com/ko/file-size-guide/"
+      ]
+    },
+    {
+      "id": "KR-06",
+      "exam": "검정고시 (GED-equivalency exam)",
+      "authority": "각 시도교육청 / kged.go.kr",
+      "document": "사진 (Photo)",
+      "format": "JPG, GIF (online)",
+      "dimensions": {
+        "width_px": 413,
+        "height_px": 531,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "여권용 사진 규격 3.5 cm×4.5 cm. 413×531 px은 표준 예시."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 1, "max_unit": "MB", "note": "온라인 접수(kged.go.kr): jpg·gif 파일 1매, 1 MB 이하."},
+      "background": null,
+      "taken_within_months": 6,
+      "requirements": [
+        "응시원서 제출 전 6개월 이내 촬영, 모자 쓰지 않은 상반신",
+        "현장 접수: 같은 인화 사진 2장",
+        "초·중·고졸 모두 동일 규격 (초·중등교육법 시행규칙 제36조)"
+      ],
+      "note": null,
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": [
+        "서울특별시교육청 공고 제2026-256호",
+        "경상남도교육청 공고 제2026-199호",
+        "경기도교육청 공고 제2026-248호 (2026-06-10)",
+        "초·중등교육법 시행규칙 제36조"
+      ],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/compress-image-to-500kb/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/",
+        "https://pixbori.com/ko/resize-images/"
+      ]
+    },
+    {
+      "id": "KR-07",
+      "exam": "TOPIK (한국어능력시험)",
+      "authority": "국립국제교육원 / 110.go.kr",
+      "document": "사진 (Photo)",
+      "format": "JPG/JPEG only",
+      "dimensions": {
+        "width_px": 413,
+        "height_px": 531,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "가로 3.5 cm×세로 4.5 cm. 표준 예시 413×531 px."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 200, "max_unit": "KB"},
+      "background": "White",
+      "taken_within_months": 6,
+      "requirements": [
+        "JPG/JPEG만, 200 KB 이내",
+        "흰색 바탕, 6개월 이내 촬영한 본인 정면 얼굴",
+        "법무부 외국인등록용 사진 규격 준용: 얼굴 정수리~턱 2.5–3.5 cm, 양쪽 귀 보임, 보정 금지"
+      ],
+      "note": "해외(일본·중국 등) 응시자는 현지 접수 기관 안내를 우선하세요.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["110.go.kr 정부민원안내콜센터 FAQ (2024-12-18)", "TOPIK 시행계획 공고 (교육부 공고 제2025-317호)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/compress-image-to-200kb/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/",
+        "https://pixbori.com/ko/resize-images/"
+      ]
+    },
+    {
+      "id": "KR-08",
+      "exam": "주민등록증 (resident registration card — new / re-issuance)",
+      "authority": "행정안전부 / 정부24",
+      "document": "사진 (Photo)",
+      "format": "JPG (on Govt24)",
+      "dimensions": {
+        "width_px": 900,
+        "height_px": 1200,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "note": "사진 규격 3.5 cm×4.5 cm. 정부24 작성 예시: 900×1200 px 이내 (2차 자료 인용 — 미확인)."
+      },
+      "file_size": {"min": null, "min_unit": "KB", "max": 1, "max_unit": "MB", "note": "정부24 신규 발급 예시 1 MB 이하 / 재발급 예시 파일 1개 3 MB까지 — 2차 자료 인용, 미확인."},
+      "background": "흰색 권장 (옅은 단색 가능)",
+      "taken_within_months": 6,
+      "requirements": [
+        "6개월 이내 촬영한 가로 3.5 cm×세로 4.5 cm, 모자를 쓰지 않은 상반신 사진 1장",
+        "여권 사진 규격으로 촬영하면 주민등록증과 여권에 모두 사용 가능",
+        "3×4 cm(반명함)는 2020-02-07 유예 종료 후 사용 불가",
+        "색안경·반사 금지"
+      ],
+      "note": "3.5×4.5 cm 규격은 공식(주민등록법 시행령 제36조 제3항)이지만 정부24 온라인 신청 파일 수치(1 MB·900×1200 px)는 2차 자료가 화면을 인용한 값으로 정부24 원문 재확인 필요(미확인).",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["mois.go.kr 주민등록증", "주민등록법 시행령 제36조 제3항", "2차: SlimIO(2026-11-17), 담킷(2026-10-20)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/passport-photo/",
+        "https://pixbori.com/ko/compress-image-to-500kb/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/",
+        "https://pixbori.com/ko/resize-images/"
+      ]
+    },
+    {
+      "id": "KR-09",
+      "exam": "대학 원서 (university application — 진학어플라이 / 유웨이어플라이)",
+      "authority": "진학어플라이 / 유웨이어플라이 / 대학 모집요강",
+      "document": "사진 (Photo)",
+      "format": "JPG/JPEG",
+      "dimensions": {
+        "width_cm": 3.0,
+        "height_cm": 4.0,
+        "width_px": 354,
+        "height_px": 472,
+        "ratio": "3:4",
+        "note": "반명함 3×4 cm. 플랫폼은 픽셀 기준을 제시하지 않고 자동 크기조절. 300 DPI 환산 354×472 px는 참고용 프리셋."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": 3,
+      "requirements": [
+        "진학어플라이: 3개월 이내 촬영한 반명함판(3×4) 사진, JPG/JPEG — 픽셀·용량 기준 없음(사이트 자동 크기조절)",
+        "유웨이어플라이: '사진편집 업로드'에서 자르기/자동 조절 — 비율이 3:4가 아니면 늘어나 보일 수 있음",
+        "대학 모집요강이 우선 (2027학년도 정시: 연세대·한성대 6개월 이내, 목원대 3개월 이내)"
+      ],
+      "note": "수능 응시원서용 3.5×4.5 cm(413×531)와 규격·비율이 다릅니다.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["진학어플라이 고객센터 FAQ", "유웨이어플라이 FAQ·초보자 도우미"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/compress-image-to-100kb/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/"
+      ]
+    },
+    {
+      "id": "KR-10",
+      "exam": "대한상공회의소 자격시험 (KORCHAM — 컴활, 워드프로세서 등)",
+      "authority": "대한상공회의소 자격평가사업단 (license.korcham.net)",
+      "document": "사진 (Photo)",
+      "format": "JPG, JPEG, PNG, GIF",
+      "dimensions": {
+        "width_px": 400,
+        "height_px": 500,
+        "ratio": "4:5 (1:1.25)",
+        "note": "등록 시 400×500 px로 변환 — 가로:세로 1:1.25 비율로 맞춰야 찌그러지지 않음."
+      },
+      "file_size": null,
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "용량 기준 안내 없음",
+        "부적격: 전신, 측면, 얼굴만, 신분증 스캔, 단체·스티커 사진, 배경 있는 사진, 캠·화상 사진, 마스크 등으로 얼굴 가린 사진",
+        "한 번 등록한 사진은 다음 접수에도 사용"
+      ],
+      "note": "여권사진(413×531, 7:9)을 그대로 올리면 가로로 약 3% 늘어납니다.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["license.korcham.net 수험자가이드 '사진파일의 규격'·FAQ"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/crop-images/",
+        "https://pixbori.com/ko/resize-images/",
+        "https://pixbori.com/ko/compress-image/",
+        "https://pixbori.com/ko/heic-to-jpg/",
+        "https://pixbori.com/ko/jpg-to-pdf/"
+      ]
+    },
+    {
+      "id": "KR-11",
+      "exam": "나라장터 제안서 PDF (차세대 나라장터 / e-발주시스템)",
+      "authority": "조달청 / NIA",
+      "document": "제안서류 일체 (Proposal PDF)",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 300, "max_unit": "MB", "note": "차세대 나라장터: 총 용량 200 MB 초과 불가. e-발주시스템: 총 용량 300 MB 초과 불가. 파일별이 아니라 제출 총량 기준."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "제안서류 일체 PDF 형식",
+        "공통 실무: 파일명 특수문자·공백 자제, 암호·편집제한 PDF 해제, 제출 전 미리보기, 제안서와 기타서류 분리 제출",
+        "공고문·시스템 안내 숫자가 최종"
+      ],
+      "note": "제출 총량 기준입니다. 불필요 페이지 정리 → 스캔본 압축 → 그래도 크면 용량 기준 분할 순서로 줄이세요.",
+      "verified": true,
+      "verified_date": "2026-12-20",
+      "sources": ["차세대 나라장터 공고문(NIA 2026, R26BK01610309 등)", "e-발주시스템 공고문(g2b 2026)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/compress-pdf/",
+        "https://pixbori.com/ko/split-pdf-by-size/",
+        "https://pixbori.com/ko/merge-images-pdf/",
+        "https://pixbori.com/ko/organize-pdf/",
+        "https://pixbori.com/ko/watermark-pdf/",
+        "https://pixbori.com/ko/file-size-guide/"
+      ]
+    },
+    {
+      "id": "KR-12",
+      "exam": "홈택스 부속서류 PDF (Hometax attachments)",
+      "authority": "국세청 홈택스",
+      "document": "결산서류 등 부속서류 (PDF)",
+      "format": "PDF",
+      "dimensions": null,
+      "file_size": {"min": null, "min_unit": "KB", "max": 50, "max_unit": "MB", "note": "한 번 제출 시 PDF 파일 10개 이내, 전체 용량 50 MB 이내 (2019 매뉴얼 기준)."},
+      "background": null,
+      "taken_within_months": null,
+      "requirements": [
+        "PDF 파일 10개 이내, 전체 50 MB 이내 — 초과 시 나눠서 여러 번 제출",
+        "PDF 변환 후 전자제출, jpg 등 이미지는 화면에서 자동 변환",
+        "파일명 특수문자(%, &, @) 주의 (_ 가능)"
+      ],
+      "note": "2019년 매뉴얼 기준값입니다. 현재 홈택스 화면의 안내 숫자를 먼저 확인하세요 (최신 화면 대조 필요 — 미확인).",
+      "verified": false,
+      "verified_date": "2026-12-20",
+      "sources": ["홈택스 '결산서류 등 부속서류 제출' 사용자 매뉴얼 (2019-03-17)", "블로그 정리 (2025-03-18)"],
+      "pixbori_tools": [
+        "https://pixbori.com/ko/compress-pdf/",
+        "https://pixbori.com/ko/split-pdf-by-size/",
+        "https://pixbori.com/ko/split-pdf-5mb/",
+        "https://pixbori.com/ko/split-pdf-10mb/",
+        "https://pixbori.com/ko/merge-images-pdf/",
+        "https://pixbori.com/ko/jpg-to-pdf/",
+        "https://pixbori.com/ko/file-size-guide/"
+      ]
+    }
+  ]
+}
