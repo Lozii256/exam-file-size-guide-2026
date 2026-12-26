@@ -1,0 +1,21 @@
+﻿browser,version,trial,target_kb,minimum_long_edge_px,from_failed_100kb,download,bytes,width_px,height_px,visible_note,sha256
+chromium,156.0.8078.79,1,100,blank,False,Download,98650,1860,2631,95% smaller · 1860 × 2631 px,5d2d2ad065170574ea5b8a429ac07dec1fe1f860be94b7fb7ebf0a9586781475
+chromium,156.0.8078.79,1,100,3508,False,None,,,,Cannot meet both limits. Reduce the minimum long edge or raise the size target.,
+chromium,156.0.8078.79,1,200,3508,True,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+chromium,156.0.8078.79,1,200,3508,False,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+chromium,156.0.8078.79,1,500,3508,False,Download,476475,2480,3508,79% smaller · 2480 × 3508 px,55e4668983b81a411686ea1c32e1a956cfd32ef88b00a4591b71b06764391cf6
+chromium,156.0.8078.79,2,100,blank,False,Download,98650,1860,2631,95% smaller · 1860 × 2631 px,5d2d2ad065170574ea5b8a429ac07dec1fe1f860be94b7fb7ebf0a9586781475
+chromium,156.0.8078.79,2,100,3508,False,None,,,,Cannot meet both limits. Reduce the minimum long edge or raise the size target.,
+chromium,156.0.8078.79,2,200,3508,True,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+chromium,156.0.8078.79,2,200,3508,False,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+chromium,156.0.8078.79,2,500,3508,False,Download,476475,2480,3508,79% smaller · 2480 × 3508 px,55e4668983b81a411686ea1c32e1a956cfd32ef88b00a4591b71b06764391cf6
+webkit,26.5,1,100,blank,False,Download,99351,1860,2631,95% smaller · 1860 × 2631 px,4ad78aa1d9294bb9de9431746c2d86e08514b953b65468c061957fe0303e1262
+webkit,26.5,1,100,3508,False,None,,,,Cannot meet both limits. Reduce the minimum long edge or raise the size target.,
+webkit,26.5,1,200,3508,True,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+webkit,26.5,1,200,3508,False,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+webkit,26.5,1,500,3508,False,Download,476475,2480,3508,79% smaller · 2480 × 3508 px,55e4668983b81a411686ea1c32e1a956cfd32ef88b00a4591b71b06764391cf6
+webkit,26.5,2,100,blank,False,Download,99351,1860,2631,95% smaller · 1860 × 2631 px,4ad78aa1d9294bb9de9431746c2d86e08514b953b65468c061957fe0303e1262
+webkit,26.5,2,100,3508,False,None,,,,Cannot meet both limits. Reduce the minimum long edge or raise the size target.,
+webkit,26.5,2,200,3508,True,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+webkit,26.5,2,200,3508,False,Download,198696,2480,3508,91% smaller · 2480 × 3508 px,97b150481a63a7e4e9eafc665dad8e0c251131ec7a270b6c9c9a733a7eef0834
+webkit,26.5,2,500,3508,False,Download,476475,2480,3508,79% smaller · 2480 × 3508 px,55e4668983b81a411686ea1c32e1a956cfd32ef88b00a4591b71b06764391cf6
