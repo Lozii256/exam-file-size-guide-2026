@@ -2,7 +2,11 @@
 
 **2026 photo, signature & PDF size requirements for India (SSC, IBPS, NEET, JEE, PAN), Korea, the US & global exams/visas, and Japan — plus machine-readable JSON.**
 
-Source checks recorded through **20 December 2026 (KST)** · 50 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
+[JEE Main 2027 file sizes](#jee-main-2027-file-sizes) · [연말정산 영수증 용량 계산](guides/korea-tax-receipts.md) · [JPG under 100 KB but rejected](guides/jpg-under-100kb.md)
+
+Original source checks recorded through **20 December 2026 (KST)**. JEE Main 2027 uploads checked separately on **27 December 2026 (KST)**.
+
+56 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
 
 > Rules change every cycle. Always re-check against the official notice, or the number shown on the upload screen. Nothing here guarantees acceptance.
 
@@ -27,7 +31,7 @@ Source checks recorded through **20 December 2026 (KST)** · 50 India specs · 1
 
 | Mark | Meaning |
 |---|---|
-| ✅ | Confirmed on 2026-12-20 against the official notice/guideline, or against a compilation that directly cross-checked it. Conflicts are called out in the notes. |
+| ✅ | Checked against an official notice or a compilation that cross-checked the notice. See each record’s `verified_date` in the [data files](specs/). |
 | ⚠️ | Sources conflict, or the value comes from an older or secondary source. **Confirm on the official portal before relying on it.** |
 
 - **File size** ranges are shown in the unit the official document uses (`KB` or `MB`). Minimums (e.g. `10–20 KB`) are enforced by many Indian and Japanese portals — a file *under* the minimum is rejected just like one over the maximum.
@@ -39,7 +43,30 @@ Source checks recorded through **20 December 2026 (KST)** · 50 India specs · 1
 
 ## India
 
-Uploads for Indian exams and government services usually enforce **both a minimum and a maximum KB**. Watch the pixel dimensions too — cm-only notices (CTET, NEET, JEE) have no official pixel figure.
+Read the minimum as well as the maximum. Check the document name before you choose a file.
+
+### JEE Main 2027 file sizes
+
+**A 240 kB Class 10 marksheet is already within the 50–300 kB range.** If the PDF is clear, keep it. Reducing it to 40 kB would put it below the minimum.
+
+The [NTA information bulletin](https://jeemain.nta.nic.in/document/information-bulletin-2027/) lists these six uploads in Step 2, printed pages 8–9. Use the fields your application shows.
+
+| Upload | Format | File size | What to check |
+|---|---|---|---|
+| Scanned passport-size photo | JPG/JPEG | 10–200 kB | Recent colour photo, white background, 80% face including ears, no mask. The live capture is separate. |
+| Signature | JPG/JPEG | 10–100 kB | A 150 kB JPG can meet the photo limit and fail here. |
+| Class 10 or equivalent certificate or marksheet | PDF | 50–300 kB | Check the name and each mark in the saved copy. |
+| Disability or UDID certificate | PDF | 50–300 kB | Only if applicable. |
+| Certificate regarding physical limitation to write | PDF | 50–300 kB | Only if applicable. Use its own field. |
+| Non-Indian passport | PDF | 50–300 kB | For foreign nationals, including OCI cardholders. The 2026 identity-proof JPG rule below does not apply here. |
+
+- **Camera rejected the photo?** Retake it in the application. The bulletin requires both live capture and a scanned photo. Compressing a saved JPG cannot fix the camera step.
+- **Looking for a category certificate upload?** NTA asks for details instead. See the [2027 FAQ](https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201718701424.pdf), questions 5, 13–14, 30 and 48, for the passport, session, certificate and live-photo rules.
+- **Applying for Session 2?** If you applied for Session 1, sign in with the same application number to apply and pay for Session 2. If you apply only for Session 2, register when its form opens. Check [NTA notices](https://jeemain.nta.nic.in/) and the fields shown after login before preparing files again.
+
+[See why smaller PDFs can make a mark hard to read](#the-pdf-passed-200-kb-can-you-still-read-the-amount).
+
+### India reference table
 
 | Exam (authority) | Document | Format | Dimensions | File size | Requirements & notes | ✓ |
 |---|---|---|---|---|---|---|
@@ -52,8 +79,8 @@ Uploads for Indian exams and government services usually enforce **both a minimu
 | NEET (UG) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
 | **JEE (Main) 2026** (NTA) | Photo | JPG/JPEG | — | 10–200 KB | Colour; white background; face 80 % incl. ears; no mask; live photo captured separately. | ✅ |
 | JEE (Main) 2026 | Signature | JPG/JPEG | — | 10–100 KB | Clearly legible. | ✅ |
-| JEE (Main) 2026 | Class X / UDID certificate | PDF | — | 50–300 KB | The [official 2027 bulletin](https://jeemain.nta.nic.in/document/information-bulletin-2027/) (pp. 8–9) confirms 50–300 kB for a readable PDF of the Class 10 or equivalent certificate or marksheet, and for the Disability/UDID certificate where applicable. Check the current upload field and reopen the PDF before submitting. | ✅ |
-| JEE (Main) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
+| JEE (Main) 2026 | Class X / UDID certificate | PDF | — | 50–300 KB | See the [2027 table](#jee-main-2027-file-sizes) for current document types. | ✅ |
+| JEE (Main) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | 2026 only. The 2027 non-Indian passport field takes a PDF. | ✅ |
 | **IBPS 2026-27** (PO/MT, Clerk, SO, RRB) | Photo | JPG/JPEG | 200×230 px (preferred); 4.5×3.5 cm | 20–50 KB | Recent colour passport-style photo; light/white background. | ✅ |
 | IBPS 2026-27 | Signature | JPG/JPEG | 140×60 px (preferred) | 10–20 KB | Black ink on white; no block capitals; must match the attendance-sheet signature. | ✅ |
 | IBPS 2026-27 | Left thumb impression | JPG/JPEG | 240×240 px (preferred; 200 DPI, 3×3 cm) | 20–50 KB | Black or blue ink. | ✅ |
@@ -209,9 +236,9 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 **Worked example** · [My JPG is under 100 KB. Why did the pixel check fail?](guides/jpg-under-100kb.md) Compare small print at three settings in Chromium and see file sizes from both browsers.
 
 1. **Minimum size limits.** India (SSC, NEET, IBPS, CTET, HTET, TNEA…), Japan (マイナンバー online = 20 KB), the UK passport (50 KB) and Canada's digital passport photo (200 KB) all reject files that are *too small*. If you fall below a minimum, export again from the original at higher quality within the required dimensions.
-2. **Live photo capture.** SSC 2026 (CGL/CHSL) and NTA exams (NEET, JEE Main, CUET, UGC-NET) take the photo inside the application module. Don't prepare a photo file unless the notice asks for one.
+2. **Live photo capture.** SSC 2026 (CGL/CHSL) and NTA exams (NEET, JEE Main, CUET, UGC-NET) use live capture. JEE Main 2027 also requires a separate scanned photo. Check the notice for your exam and year.
 3. **Never "remove the background" on an ID photo.** Passport, visa, OCI, Canada passport, マイナンバー and 在留カード rules all require an *unaltered* photo; background removal or retouching is a rejection ground. Re-shoot against the required background.
-4. **cm-only notices have no official pixel rule.** CTET, NEET, JEE Main and several Japanese forms state cm only. Pixel values like 354×472 (3×4 cm @300 DPI) are conversions, not official requirements.
+4. **cm-only notices have no official pixel rule.** CTET, NEET and several Japanese forms state cm only. Pixel values like 354×472 (3×4 cm @300 DPI) are conversions, not official requirements.
 5. **Pixel and KB limits differ even for the "same" photo size.** 3.5×4.5 cm is 137×177 px for national civil service, 413×531 px for passport/TOPIK, and 100 KB for local civil service. Use the exact numbers asked for.
 6. **Password-protected PDFs.** If the form needs an unencrypted copy, use one the issuer allows you to submit. Printing to PDF can remove signature information, form fields or data that the portal reads.
 7. **PDF compression.** Image-heavy scans may shrink more than text documents. Reopen the result to check fine print. Split only if the portal accepts multiple files and each part can meet the limit.
@@ -225,7 +252,7 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 
 | File | Scope | Specs |
 |---|---|---|
-| [`specs/india.json`](specs/india.json) | SSC, NEET, JEE Main, IBPS, PAN (Protean/UTIITSL), Passport Seva, UPSC, GATE, CTET, CUET, UGC/CSIR NET, RRB, HTET, OCI, India e-Visa, IGNOU, DU, TNEA | 50 |
+| [`specs/india.json`](specs/india.json) | SSC, NEET, JEE Main, IBPS, PAN (Protean/UTIITSL), Passport Seva, UPSC, GATE, CTET, CUET, UGC/CSIR NET, RRB, HTET, OCI, India e-Visa, IGNOU, DU, TNEA | 56 |
 | [`specs/korea.json`](specs/korea.json) | National/local civil service, TOEIC, Korean History exam, 반명함, 검정고시, TOPIK, 주민등록증, university application, KORCHAM, KONEPS, Hometax | 12 |
 | [`specs/global.json`](specs/global.json) | DS-160, US passport (print + online renewal), DV Lottery, UK passport (digital + print), Schengen, Canada passport (print + digital), LinkedIn, Discord, Gmail | 16 |
 | [`specs/japan.json`](specs/japan.json) | 履歴書 (print + data), マイナンバーカード (print + online), 運転免許証, パスポート, 在留カード, e-Tax attachments, 確定申告 scan, 在留申請オンライン, 領収書 | 11 |
