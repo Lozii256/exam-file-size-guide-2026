@@ -93,22 +93,18 @@
       "document": "Digital photo upload",
       "format": "JPG/JPEG, PNG, HEIC, HEIF",
       "dimensions": {
-        "ratio": "1:1 (square)",
-        "note": "2×2 in (51×51 mm) square photo."
+        "ratio": null,
+        "note": "Upload the original photo. Use the application to reposition or crop it. The 2 × 2 inch measurement is for prints."
       },
       "file_size": {"min": 54, "min_unit": "KB", "max": 10, "max_unit": "MB", "note": "54 KB – 10 MB (travel.state.gov online renewal guidance, updated 2026-05-04)."},
       "background": "White / off-white",
       "taken_within_months": 6,
-      "requirements": ["Same photo composition as a US passport photo (2×2 in, head 25–35 mm, no glasses)"],
-      "note": "HEIC/HEIF accepted by the portal; convert to JPG if you need to edit or resize.",
+      "requirements": ["Use an original colour photo taken in the last six months.", "Face the camera with eyes open against a plain white or off-white background.", "Do not apply filters or digital edits, or scan a print."],
+      "note": "HEIC and HEIF are accepted. Use the original file and follow the instructions in the renewal application.",
       "verified": true,
-      "verified_date": "2026-12-20",
-      "sources": ["travel.state.gov — Upload a digital photo for online renewal (updated 2026-05-04)"],
-      "pixbori_tools": [
-        "https://pixbori.com/en/heic-to-jpg/",
-        "https://pixbori.com/en/resize-images/",
-        "https://pixbori.com/en/compress-image/"
-      ]
+      "verified_date": "2026-12-27",
+      "sources": ["https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html"],
+      "pixbori_tools": []
     },
     {
       "id": "GL-03",
