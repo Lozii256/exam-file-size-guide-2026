@@ -320,14 +320,14 @@
         "ratio": "4:3 (photo)",
         "note": "写真は4:3、200 dpi以上推奨。ファイル1件あたりの画素数・容量上限はQ&A本文で確認できず（未確認）。"
       },
-      "file_size": {"min": null, "min_unit": "MB", "max": 25, "max_unit": "MB", "note": "添付資料の合計 25 MB以下。"},
+      "file_size": {"min": null, "min_unit": "MB", "max": 25, "max_unit": "MB", "note": "在留申請1件につき、顔写真を含めて20ファイル・合計25 MBまで。"},
       "background": "なし（写真は無背景）",
       "taken_within_months": 6,
-      "requirements": ["添付資料の合計25 MB以下", "写真は .jpg/.jpeg、4:3、200 dpi以上推奨、6か月以内・無帽・正面・無背景", "パスワード付きPDF不可"],
+      "requirements": ["顔写真を含めて最大20ファイル・合計25 MB以下", "写真は .jpg/.jpeg、4:3、200 dpi以上推奨、6か月以内・無帽・正面・無背景", "パスワード付きPDF不可"],
       "note": "ファイルごとの上限は未確認。書類ごとに分けて提出すると審査が早いとの実務案内あり。",
       "verified": false,
       "verified_date": "2026-12-20",
-      "sources": ["出入国在留管理庁 オンライン申請 Q&A を引用した行政書士整理 (2026-11-29, 2026-07-21)"],
+      "sources": ["出入国在留管理庁 オンライン申請 Q&A を引用した行政書士整理 (2026-11-29, 2026-07-21)", "出入国在留管理庁 操作マニュアル §4.2.3（45ページ）: https://www.moj.go.jp/isa/content/001452663.pdf#page=45"],
       "pixbori_tools": [
         "https://pixbori.com/ja/compress-pdf/",
         "https://pixbori.com/ja/split-pdf-by-size/",
