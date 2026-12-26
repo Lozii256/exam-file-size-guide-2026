@@ -52,7 +52,7 @@ Uploads for Indian exams and government services usually enforce **both a minimu
 | NEET (UG) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
 | **JEE (Main) 2026** (NTA) | Photo | JPG/JPEG | — | 10–200 KB | Colour; white background; face 80 % incl. ears; no mask; live photo captured separately. | ✅ |
 | JEE (Main) 2026 | Signature | JPG/JPEG | — | 10–100 KB | Clearly legible. | ✅ |
-| JEE (Main) 2026 | Class X / UDID certificate | PDF | — | 50–300 KB | 2027 Session 1 is reported to keep the same ranges — re-confirm in the 2027 bulletin. | ✅ |
+| JEE (Main) 2026 | Class X / UDID certificate | PDF | — | 50–300 KB | The [official 2027 bulletin](https://jeemain.nta.nic.in/document/information-bulletin-2027/) (pp. 8–9) confirms 50–300 kB for a readable PDF of the Class 10 or equivalent certificate or marksheet, and for the Disability/UDID certificate where applicable. Check the current upload field and reopen the PDF before submitting. | ✅ |
 | JEE (Main) 2026 | Identity proof (non-Aadhaar) | JPG/JPEG | — | 10–200 KB | | ✅ |
 | **IBPS 2026-27** (PO/MT, Clerk, SO, RRB) | Photo | JPG/JPEG | 200×230 px (preferred); 4.5×3.5 cm | 20–50 KB | Recent colour passport-style photo; light/white background. | ✅ |
 | IBPS 2026-27 | Signature | JPG/JPEG | 140×60 px (preferred) | 10–20 KB | Black ink on white; no block capitals; must match the attendance-sheet signature. | ✅ |

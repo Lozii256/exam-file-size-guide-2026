@@ -264,10 +264,10 @@
       "background": null,
       "taken_within_months": null,
       "requirements": ["PDF, 50–300 KB"],
-      "note": "Session 1 of JEE Main 2027 is reported to keep the same ranges (secondary source, Nov 2026) — re-confirm in the 2027 bulletin.",
+      "note": "The official 2027 bulletin (pp. 8–9) confirms 50–300 kB for a readable PDF of the Class 10 or equivalent certificate or marksheet, and for the Disability/UDID certificate where applicable. Check the current upload field.",
       "verified": true,
       "verified_date": "2026-12-20",
-      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)"],
+      "sources": ["NTA — JEE (Main) 2026 Information Bulletin (2025-10-31 / 2025-11-02)", "NTA — JEE Main 2027 Information Bulletin, pp. 8–9: https://jeemain.nta.nic.in/document/information-bulletin-2027/"],
       "pixbori_tools": [
         "https://pixbori.com/en/compress-pdf-to-300kb/",
         "https://pixbori.com/en/compress-pdf/"
