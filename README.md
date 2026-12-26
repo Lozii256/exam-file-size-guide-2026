@@ -241,10 +241,28 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 4. **cm-only notices have no official pixel rule.** CTET, NEET and several Japanese forms state cm only. Pixel values like 354×472 (3×4 cm @300 DPI) are conversions, not official requirements.
 5. **Pixel and KB limits differ even for the "same" photo size.** 3.5×4.5 cm is 137×177 px for national civil service, 413×531 px for passport/TOPIK, and 100 KB for local civil service. Use the exact numbers asked for.
 6. **Password-protected PDFs.** If the form needs an unencrypted copy, use one the issuer allows you to submit. Printing to PDF can remove signature information, form fields or data that the portal reads.
-7. **PDF compression.** Image-heavy scans may shrink more than text documents. Reopen the result to check fine print. Split only if the portal accepts multiple files and each part can meet the limit.
+7. **PDF compression.** [Can a 3 MB scan fit a 2 MB limit?](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit) Image-heavy scans may shrink more than text documents. Reopen the result to check fine print. Split only if the portal accepts multiple files and each part can meet the limit.
 8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. If a portal requires a specific DPI value, inspect the saved file’s resolution tag as well as its pixel dimensions.
 9. **DV-2027 was not published as of 2026-12-20.** Don't trust dates or forms from older DV years; check dvprogram.state.gov.
 10. **Upload screen wins.** Where this guide, a secondary site, and the portal's upload screen disagree, the portal is the final word.
+
+### Can a 3 MB PDF fit a 2 MB upload limit?
+
+**Yes, in this test.** A three-page, 3,000,000-byte scan came out at **693,116 bytes in Chromium** and **766,577 bytes in WebKit**. I reopened both downloads and checked the small codes on all three pages. Your result will depend on the file and browser.
+
+**If the file already says “2 MB,” check the exact byte count first.** Use *Properties → Size* on Windows or *Get Info → Size* on a Mac. Ignore *Size on disk*. If the upload form gives a number in bytes, follow that number.
+
+| File size in bytes | Under 2,000,000 | Up to and including 2,000,000 |
+|---:|:---:|:---:|
+| 1,999,999 | Fits | Fits |
+| 2,000,000 | Too large | Fits |
+| 2,000,001 | Too large | Too large |
+
+Two MiB equals 2,097,152 bytes. A rounded “2 MB” label alone cannot tell you which limit the form uses. Also check whether the limit covers one file or all attachments together.
+
+If the original fits, keep it. If you need a smaller copy and the issuer allows changes, [compress the PDF to under 2 MB](https://pixbori.com/en/compress-pdf-to-2mb/). I maintain PixBori. This preset targets **under 2,000,000 bytes**. Check the saved copy for page order, stamps and small numbers. Keep signed originals intact and follow the issuer’s instructions.
+
+[See the 10 test results](guides/examples/pdf-2mb-check.csv) · 27 December 2026, KST. I tested five synthetic scans locally in two browser engines with a mobile viewport. Three copies differed only in PDF whitespace to test the one-byte boundary. No files went to a submission portal.
 
 ---
 
@@ -311,7 +329,7 @@ The tables above tell you the target numbers. I maintain [PixBori](https://pixbo
 | File size check guide | — | [file-size-guide](https://pixbori.com/ko/file-size-guide/) | — |
 | Photo editor (crop, adjust, mosaic) | — | [image-editor](https://pixbori.com/ko/image-editor/) | — |
 
-**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB](https://pixbori.com/en/compress-pdf-to-2mb/); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
+**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB worked example](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
 
 **Full guides on PixBori (live):** [SSC signature resize — 6×2 cm, 10–20 KB](https://pixbori.com/en/ssc-photo-signature-size/) · [IBPS photo, signature, thumb & declaration resizer](https://pixbori.com/en/ibps-photo-signature-size/).
 

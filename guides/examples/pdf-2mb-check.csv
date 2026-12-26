@@ -1,0 +1,11 @@
+engine,engine_version,input_bytes,max_allowed_bytes,original_under_limit,saved_bytes,saved_identical_to_input,pages_reopened,codes_matching_in_order
+Chromium,156.0.8078.79,1999999,1999999,yes,1999999,yes,3,3
+Chromium,156.0.8078.79,2000000,1999999,no,1622722,no,3,3
+Chromium,156.0.8078.79,2000001,1999999,no,1622722,no,3,3
+Chromium,156.0.8078.79,2097152,1999999,no,1695149,no,3,3
+Chromium,156.0.8078.79,3000000,1999999,no,693116,no,3,3
+WebKit,26.5,1999999,1999999,yes,1999999,yes,3,3
+WebKit,26.5,2000000,1999999,no,1622722,no,3,3
+WebKit,26.5,2000001,1999999,no,1622722,no,3,3
+WebKit,26.5,2097152,1999999,no,1695149,no,3,3
+WebKit,26.5,3000000,1999999,no,766577,no,3,3
