@@ -1,8 +1,8 @@
 # Exam & Government File Size Guide 2026
 
-**Verified 2026 photo, signature & PDF size requirements for India (SSC, IBPS, NEET, JEE, PAN), Korea, the US & global exams/visas, and Japan — plus machine-readable JSON.**
+**2026 photo, signature & PDF size requirements for India (SSC, IBPS, NEET, JEE, PAN), Korea, the US & global exams/visas, and Japan — plus machine-readable JSON.**
 
-Last verified: **20 December 2026 (KST)** · 50 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
+Source checks recorded through **20 December 2026 (KST)** · 50 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
 
 > Rules change every cycle. Always re-check against the official notice, or the number shown on the upload screen. Nothing here guarantees acceptance.
 
@@ -96,9 +96,25 @@ Uploads for Indian exams and government services usually enforce **both a minimu
 
 ### India quick tips
 
-- **Minimums are traps.** SSC signature (10 KB), NEET certificate PDF (50 KB), CUET signature (10 KB) and TNEA certificate (150 KB) all reject files that are *too small*. Compression only lowers the size; if a file is under the minimum, export at larger pixels/higher quality instead.
+- **Minimums are traps.** SSC signature (10 KB), NEET certificate PDF (50 KB), CUET signature (10 KB) and TNEA certificate (150 KB) all reject files that are *too small*. If the file falls below the minimum, return to the original and export a higher-quality copy within the required dimensions.
 - **2026 SSC and NTA forms capture the photo live** — do not prepare a photo file for them unless the notice explicitly asks for one.
 - **JEE/NEET vs CUET signature**: JEE/NEET allow up to 100 KB; CUET caps at 50 KB.
+
+#### Should I compress a 240 KB marksheet?
+
+Suppose the upload field asks for **one PDF**. A 240 KB file can be too large for one field and exactly what you need for another. These are examples using 1 KB = 1,000 bytes. Check the wording on your own form.
+
+| The field says | A PDF of 240,000 bytes | What to do |
+|---|---|---|
+| Under 200 KB per file | 40,001 bytes too large | If the portal accepts an edited copy, reduce it to 199,999 bytes or less. |
+| At least 50 KB and under 500 KB per file | Inside the range | Keep the original. A 40 KB copy would fail the minimum. |
+| Up to 200 KB per page | The total alone cannot tell you if each page passes | Follow the portal’s page instructions. A two-page average of 120 KB can hide a page over 200 KB. |
+
+I run PixBori. If you need a smaller copy, open the [200 KB PDF tool](https://pixbori.com/en/compress-pdf-to-200kb/). It checks the **whole file** in your browser. Choose the maximum first. For a range, enter **Minimum KB (optional)** last because choosing a single-size preset clears that field.
+
+Select **Compress and verify PDF**. If the size passes, use **Download verified PDF** and reopen the saved copy. Check the names, marks and seals. If you see **Target not met**, check whether you can re-scan the paper document at the resolution allowed by the form. Keep issued originals and signed PDFs intact.
+
+To try this without selecting personal documents, choose **Try a sample PDF** and run the size check. In our local test on 27 December 2026 (KST), the two-page sample came out at 86,883 bytes in Chromium and 103,976 bytes in WebKit. Both saved copies reopened with two pages. A separate 240,000-byte test PDF with no images stayed over the 200 KB limit in both browsers. The result depends on the file and browser.
 
 ---
 
@@ -120,6 +136,8 @@ Korean applications often use the same *3.5 × 4.5 cm* label with **different pi
 | **대한상공회의소 자격시험** (KORCHAM — 컴활 등) | JPG, JPEG, PNG, GIF | 400×500 px (1:1.25 / 4:5) | — (no limit listed) | Converted to 400×500 px on registration; match 4:5 or it stretches. Rejected: full body, side, face-only, ID scan, stickers, background, webcam, mask. | ✅ |
 | **나라장터 제안서 PDF** (차세대 나라장터 / e-발주) | PDF | — | total ≤200 MB (차세대) / ≤300 MB (e-발주) | Total submission size, not per file. Unencrypt PDFs; avoid special characters; preview before submitting. | ✅ |
 | **홈택스 부속서류 PDF** (국세청) | PDF | — | ≤10 files, total ≤50 MB per submission | **2019 manual** — confirm the current Hometax screen (unconfirmed). Avoid `%`, `&`, `@` in file names. | ⚠️ |
+
+**한국어 실전 예시** · [영수증은 3MB인데 ‘5MB 용량 초과’가 뜰 때 확인할 것](guides/korea-tax-receipts.md) — 연말정산 간소화 PDF 원본은 그대로 두고 첨부 가능한 용량을 계산하는 방법입니다.
 
 ---
 
@@ -167,14 +185,14 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 
 ## Common pitfalls
 
-1. **Minimum size limits.** India (SSC, NEET, IBPS, CTET, HTET, TNEA…), Japan (マイナンバー online = 20 KB), the UK passport (50 KB) and Canada's digital passport photo (200 KB) all reject files that are *too small*. Compression only lowers size — if you're under the minimum, export at more pixels or higher quality.
+1. **Minimum size limits.** India (SSC, NEET, IBPS, CTET, HTET, TNEA…), Japan (マイナンバー online = 20 KB), the UK passport (50 KB) and Canada's digital passport photo (200 KB) all reject files that are *too small*. If you fall below a minimum, export again from the original at higher quality within the required dimensions.
 2. **Live photo capture.** SSC 2026 (CGL/CHSL) and NTA exams (NEET, JEE Main, CUET, UGC-NET) take the photo inside the application module. Don't prepare a photo file unless the notice asks for one.
 3. **Never "remove the background" on an ID photo.** Passport, visa, OCI, Canada passport, マイナンバー and 在留カード rules all require an *unaltered* photo; background removal or retouching is a rejection ground. Re-shoot against the required background.
 4. **cm-only notices have no official pixel rule.** CTET, NEET, JEE Main and several Japanese forms state cm only. Pixel values like 354×472 (3×4 cm @300 DPI) are conversions, not official requirements.
 5. **Pixel and KB limits differ even for the "same" photo size.** 3.5×4.5 cm is 137×177 px for national civil service, 413×531 px for passport/TOPIK, and 100 KB for local civil service. Use the exact numbers asked for.
-6. **Password-protected PDFs.** e-Tax, Hometax, KONEPS and most portals do not accept encrypted PDFs. Open the PDF in a reader and save/print a clean copy first.
-7. **PDF compression is not magic.** Scanned-image PDFs shrink well; text-based PDFs shrink little. Always check the result size, and if it is still over the limit, split by size.
-8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. Browser tools do not write DPI metadata — use an editor that can set DPI when a portal requires it.
+6. **Password-protected PDFs.** If the form needs an unencrypted copy, use one the issuer allows you to submit. Printing to PDF can remove signature information, form fields or data that the portal reads.
+7. **PDF compression.** Image-heavy scans may shrink more than text documents. Reopen the result to check fine print. Split only if the portal accepts multiple files and each part can meet the limit.
+8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. If a portal requires a specific DPI value, inspect the saved file’s resolution tag as well as its pixel dimensions.
 9. **DV-2027 was not published as of 2026-12-20.** Don't trust dates or forms from older DV years; check dvprogram.state.gov.
 10. **Upload screen wins.** Where this guide, a secondary site, and the portal's upload screen disagree, the portal is the final word.
 
@@ -221,7 +239,7 @@ Validate locally with `python3 -m json.tool specs/india.json`.
 
 ## Free browser-local tools (PixBori)
 
-The tables above tell you the target numbers. [PixBori](https://pixbori.com/) is a free set of **browser-local** file tools that does the editing on your device — files are processed in the browser and are not uploaded to a server.
+The tables above tell you the target numbers. I maintain [PixBori](https://pixbori.com/). The tools below process files in your browser without uploading them to a conversion server. If you share a result, the app you select receives the file.
 
 | Task | English | 한국어 | 日本語 |
 |---|---|---|---|
@@ -234,7 +252,7 @@ The tables above tell you the target numbers. [PixBori](https://pixbori.com/) is
 | HEIC → JPG | [heic-to-jpg](https://pixbori.com/en/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ko/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ja/heic-to-jpg/) |
 | Grayscale image (scans) | [grayscale-image](https://pixbori.com/en/grayscale-image/) | [grayscale-image](https://pixbori.com/ko/grayscale-image/) | [grayscale-image](https://pixbori.com/ja/grayscale-image/) |
 | Convert images (PNG/WebP/etc.) | [convert-images](https://pixbori.com/en/convert-images/) | [convert-images](https://pixbori.com/ko/convert-images/) | [convert-images](https://pixbori.com/ja/convert-images/) |
-| Compress PDF (3 strength levels) | [compress-pdf](https://pixbori.com/en/compress-pdf/) | [compress-pdf](https://pixbori.com/ko/compress-pdf/) | [compress-pdf](https://pixbori.com/ja/compress-pdf/) |
+| Compress PDF | [compress-pdf](https://pixbori.com/en/compress-pdf/) | [compress-pdf](https://pixbori.com/ko/compress-pdf/) | [compress-pdf](https://pixbori.com/ja/compress-pdf/) |
 | Split PDF by size | [split-pdf-by-size](https://pixbori.com/en/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ko/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ja/split-pdf-by-size/) |
 | Photos → PDF | [jpg-to-pdf](https://pixbori.com/en/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ko/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ja/jpg-to-pdf/) |
 | Merge photos and PDFs | [merge-images-pdf](https://pixbori.com/en/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ko/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ja/merge-images-pdf/) |
@@ -243,24 +261,24 @@ The tables above tell you the target numbers. [PixBori](https://pixbori.com/) is
 | File size check guide | — | [file-size-guide](https://pixbori.com/ko/file-size-guide/) | — |
 | Photo editor (crop, adjust, mosaic) | — | [image-editor](https://pixbori.com/ko/image-editor/) | — |
 
-**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB](https://pixbori.com/en/compress-pdf-to-200kb/) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB](https://pixbori.com/en/compress-pdf-to-2mb/); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
+**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB](https://pixbori.com/en/compress-pdf-to-2mb/); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
 
 **Full guides on PixBori (live):** [SSC signature resize — 6×2 cm, 10–20 KB](https://pixbori.com/en/ssc-photo-signature-size/) · [IBPS photo, signature, thumb & declaration resizer](https://pixbori.com/en/ibps-photo-signature-size/).
 
 ### Honest limitations of these tools
 
-- **Compression only lowers size.** None of the tools can increase a file to meet a minimum KB — export at larger pixels or higher quality instead.
-- **PDF compression has 3 strength levels only** (mild / balanced / strong) — there is no "target MB" input and no automatic "fit to 5 MB". Check the result size; if it's still over, split the PDF by size.
-- **Encrypted PDFs can't be opened.** Remove the password in a PDF reader first (print → save as PDF), then compress.
-- **No DPI metadata writing.** If a portal checks the DPI tag (100/200/300/600), save it from an editor that can set DPI.
-- **No background removal for ID photos** — official rules require unaltered photos.
-- **No file renaming** — rename the output to the name the portal requires (e.g. UPSC's `board_certificate`).
+- **Below the minimum?** Start again from the original at higher quality. Check both ends of the permitted range after export.
+- **PDF size checks.** The target-size tools use a strict upper bound. A 500 KB target with a 50 KB minimum accepts 50,000 through 499,999 bytes. A file that already fits may be returned unchanged.
+- **Protected documents.** Keep the original when the issuer requires it. The target-size tool keeps the original when it detects a digital signature. Ask the issuer about an acceptable copy if it exceeds the limit.
+- **DPI tags.** Check how the chosen tool exports the file. Meeting a pixel limit alone does not confirm DPI.
+- **ID photo backgrounds.** Follow the application rules. If edits are prohibited, retake the photo against the required background.
+- **File names.** Check the name of the saved file against the portal’s instructions before uploading.
 
 ---
 
 ## Sources and verification
 
-Every figure was checked on **20 December 2026 (KST)** against official notices, official FAQs and — where the official page is a PDF or portal behind a form — against compilations that directly cross-checked those official documents. Per-item sources are in the `sources` array of each JSON spec.
+See the sources and notes in the JSON specs. Some figures come from older notices or secondary sources. Check the current application form before preparing your files.
 
 | Group | Primary sources |
 |---|---|
