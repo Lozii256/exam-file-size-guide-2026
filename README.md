@@ -110,6 +110,8 @@ Suppose the upload field asks for **one PDF**. A 240 KB file can be too large fo
 | At least 50 KB and under 500 KB per file | Inside the range | Keep the original. A 40 KB copy would fail the minimum. |
 | Up to 200 KB per page | The total alone cannot tell you if each page passes | Follow the portal’s page instructions. A two-page average of 120 KB can hide a page over 200 KB. |
 
+[Print the one-page marksheet checklist (PDF)](guides/examples/marksheet-limit-en.pdf) and write down your own limits before editing a file. The checklist itself is **32,701 bytes**. If the upload requires at least 50 KB, a file this small would fail even though it is well below 500 KB. Use the sheet for practice only. On a phone, tap the address at the bottom of the downloaded PDF.
+
 I run PixBori. If you need a smaller copy, open the [200 KB PDF tool](https://pixbori.com/en/compress-pdf-to-200kb/). It checks the **whole file** in your browser. Choose the maximum first. For a range, enter **Minimum KB (optional)** last because choosing a single-size preset clears that field.
 
 Select **Compress and verify PDF**. If the size passes, use **Download verified PDF** and reopen the saved copy. Check the names, marks and seals. If you see **Target not met**, check whether you can re-scan the paper document at the resolution allowed by the form. Keep issued originals and signed PDFs intact.
