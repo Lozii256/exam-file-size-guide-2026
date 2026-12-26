@@ -187,6 +187,8 @@ Korean applications often use the same *3.5 × 4.5 cm* label with **different pi
 
 **한국어 실전 예시** · [영수증은 3MB인데 ‘5MB 용량 초과’가 뜰 때 확인할 것](guides/korea-tax-receipts.md) — 연말정산 간소화 PDF 원본은 그대로 두고 첨부 가능한 용량을 계산하는 방법입니다.
 
+**여권 재발급** · [JPG 두 개 중 어떤 사진을 올려야 할까요?](guides/korea-passport-single-photo.md) 인화용 파일을 100KB 아래로 줄여도 신청용 사진이 되지 않는 이유를 예시로 확인하세요.
+
 ---
 
 ## United States and Global
