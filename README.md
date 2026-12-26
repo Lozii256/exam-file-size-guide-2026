@@ -116,6 +116,25 @@ Select **Compress and verify PDF**. If the size passes, use **Download verified 
 
 To try this without selecting personal documents, choose **Try a sample PDF** and run the size check. In our local test on 27 December 2026 (KST), the two-page sample came out at 86,883 bytes in Chromium and 103,976 bytes in WebKit. Both saved copies reopened with two pages. A separate 240,000-byte test PDF with no images stayed over the 200 KB limit in both browsers. The result depends on the file and browser.
 
+#### The PDF passed 200 KB. Can you still read the amount?
+
+**Check the smallest digits in the saved file against the original.** I tried PixBori on a four-page test scan. The 120,940-byte PDF passed the size check. Text recognition (OCR) returned **4,827.45** for an amount printed as **4,827.35**.
+
+The table shows the same 9-point line on page 4. Each export started with the original scan. For the split versions, I split the original first, then compressed each part.
+
+| Chromium export | Page 4 at the same zoom | Combined bytes |
+|---|---|---:|
+| Original | <img src="guides/examples/pdf-p4-source.png" width="232" alt="Original line reads CHECK 4,827.35"> | 1,954,864 |
+| One PDF under 200 KB | <img src="guides/examples/pdf-p4-whole200.png" width="232" alt="One small PDF with visibly blurred digits"> | 120,940 |
+| Two PDFs under 200 KB each | <img src="guides/examples/pdf-p4-half2.png" width="232" alt="Page four in a two-page file with soft edges on the digits"> | 233,577 |
+| Four PDFs under 200 KB each | <img src="guides/examples/pdf-p4-one4.png" width="232" alt="Single-page copy showing CHECK 4,827.35"> | 433,560 |
+
+- **One file under 200 KB, or 200 KB total.** Neither split version meets these rules. If a necessary digit is hard to read, keep the original and ask the recipient which scan settings or alternative submission method they accept.
+- **Up to four separate files, 200 KB each.** If the recipient allows splitting, check the combined limit as well. In the page-range splitter, choose **Fixed page count**, set **Pages per file** to **1**, and confirm the order. After compression, reopen every file. OCR matched all four lines in the files saved by both browsers.
+- **One file under 500 KB.** The same four-page scan fit in one file at 433,878 bytes in Chromium and 459,038 in WebKit. All four lines read correctly. Use the space the form allows.
+
+[View the measurements](guides/examples/pdf-p4.csv). I tested a fictional worksheet on 27 December 2026 (KST) using a local copy of the English interface in Chromium and WebKit. Poppler rendered the same area at 450 dpi and Tesseract read it. OCR can misread a visible digit. Results can vary by scan and reader.
+
 ---
 
 ## Korea
