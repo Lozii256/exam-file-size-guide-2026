@@ -369,7 +369,7 @@ The tables above tell you the target numbers. I maintain [PixBori](https://pixbo
 
 - **Below the minimum?** Start again from the original at higher quality. Check both ends of the permitted range after export.
 - **PDF size checks.** The target-size tools use a strict upper bound. A 500 KB target with a 50 KB minimum accepts 50,000 through 499,999 bytes. A file that already fits may be returned unchanged.
-- **Protected documents.** Keep the original when the issuer requires it. The target-size tool keeps the original when it detects a digital signature. Ask the issuer about an acceptable copy if it exceeds the limit.
+- **Protected documents.** PixBori maintainer note: before compressing a PDF that shows a signature, open the [Signatures panel in Adobe Acrobat](https://helpx.adobe.com/acrobat/desktop/e-sign-documents/manage-digital-signatures/validate-digital-sign.html) and choose **Validate Signatures** to check any certificate-based signature. The target-size tool keeps the original when it detects a digital signature. If the signed original exceeds the upload limit, keep it intact and ask the recipient about an alternative submission method.
 - **DPI tags.** Check how the chosen tool exports the file. Meeting a pixel limit alone does not confirm DPI.
 - **ID photo backgrounds.** Follow the application rules. If edits are prohibited, retake the photo against the required background.
 - **File names.** Check the name of the saved file against the portal’s instructions before uploading.
