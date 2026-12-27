@@ -343,23 +343,23 @@ The tables above tell you the target numbers. I maintain [PixBori](https://pixbo
 
 | Task | English | 한국어 | 日本語 |
 |---|---|---|---|
-| Resize to exact pixels | [resize-images](https://pixbori.com/en/resize-images/) | [resize-images](https://pixbori.com/ko/resize-images/) | [resize-images](https://pixbori.com/ja/resize-images/) |
-| Crop to an aspect ratio | [crop-images](https://pixbori.com/en/crop-images/) | [crop-images](https://pixbori.com/ko/crop-images/) | [crop-images](https://pixbori.com/ja/crop-images/) |
-| Compress an image to a target KB (custom KB input) | [compress-image](https://pixbori.com/en/compress-image/) | [compress-image](https://pixbori.com/ko/compress-image/) | [compress-image](https://pixbori.com/ja/compress-image/) |
-| Image size presets (100 / 200 / 500 KB) | [compress-image-to-100kb](https://pixbori.com/en/compress-image-to-100kb/) | [100kb](https://pixbori.com/ko/compress-image-to-100kb/) | [100kb](https://pixbori.com/ja/compress-image-to-100kb/) |
-| Passport photo crop (3.5×4.5 → 413×531, US 600×600 presets) | [passport-photo](https://pixbori.com/en/passport-photo/) | [passport-photo](https://pixbori.com/ko/passport-photo/) | [passport-photo](https://pixbori.com/ja/passport-photo/) |
-| Signature resizer | [signature-resizer](https://pixbori.com/en/signature-resizer/) · [photo-signature-resizer](https://pixbori.com/en/photo-signature-resizer/) | — | — |
-| HEIC → JPG | [heic-to-jpg](https://pixbori.com/en/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ko/heic-to-jpg/) | [heic-to-jpg](https://pixbori.com/ja/heic-to-jpg/) |
-| Grayscale image (scans) | [grayscale-image](https://pixbori.com/en/grayscale-image/) | [grayscale-image](https://pixbori.com/ko/grayscale-image/) | [grayscale-image](https://pixbori.com/ja/grayscale-image/) |
-| Convert images (PNG/WebP/etc.) | [convert-images](https://pixbori.com/en/convert-images/) | [convert-images](https://pixbori.com/ko/convert-images/) | [convert-images](https://pixbori.com/ja/convert-images/) |
-| Compress PDF | [compress-pdf](https://pixbori.com/en/compress-pdf/) | [compress-pdf](https://pixbori.com/ko/compress-pdf/) | [compress-pdf](https://pixbori.com/ja/compress-pdf/) |
-| Split PDF by size | [split-pdf-by-size](https://pixbori.com/en/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ko/split-pdf-by-size/) | [split-pdf-by-size](https://pixbori.com/ja/split-pdf-by-size/) |
-| Photos → PDF | [jpg-to-pdf](https://pixbori.com/en/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ko/jpg-to-pdf/) | [jpg-to-pdf](https://pixbori.com/ja/jpg-to-pdf/) |
-| Merge photos and PDFs | [merge-images-pdf](https://pixbori.com/en/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ko/merge-images-pdf/) | [merge-images-pdf](https://pixbori.com/ja/merge-images-pdf/) |
-| PDF → JPG | [pdf-to-jpg](https://pixbori.com/en/pdf-to-jpg/) | [pdf-to-jpg](https://pixbori.com/ko/pdf-to-jpg/) | [pdf-to-jpg](https://pixbori.com/ja/pdf-to-jpg/) |
-| Organize PDF (remove/reorder pages) | [organize-pdf](https://pixbori.com/en/organize-pdf/) | [organize-pdf](https://pixbori.com/ko/organize-pdf/) | [organize-pdf](https://pixbori.com/ja/organize-pdf/) |
-| File size check guide | — | [file-size-guide](https://pixbori.com/ko/file-size-guide/) | — |
-| Photo editor (crop, adjust, mosaic) | — | [image-editor](https://pixbori.com/ko/image-editor/) | — |
+| Resize to exact pixels | [Resize images](https://pixbori.com/en/resize-images/) | [이미지 크기 조절](https://pixbori.com/ko/resize-images/) | [画像サイズ変更](https://pixbori.com/ja/resize-images/) |
+| Crop to an aspect ratio | [Crop images](https://pixbori.com/en/crop-images/) | [이미지 자르기](https://pixbori.com/ko/crop-images/) | [画像の切り抜き](https://pixbori.com/ja/crop-images/) |
+| Set a limit per photo (e.g. 200 KB or 500 KB) | [Compress images](https://pixbori.com/en/compress-image/) | [이미지 압축](https://pixbori.com/ko/compress-image/) | [画像圧縮](https://pixbori.com/ja/compress-image/) |
+| Start with a 100 KB limit | [Compress images to 100 KB or less](https://pixbori.com/en/compress-image-to-100kb/) | [이미지 100 KB 이하로 압축](https://pixbori.com/ko/compress-image-to-100kb/) | [画像を100 KB以下に圧縮](https://pixbori.com/ja/compress-image-to-100kb/) |
+| Crop to 413 × 531 or 600 × 600 pixels | [Passport & visa photos](https://pixbori.com/en/passport-photo/) | [여권·비자 사진](https://pixbori.com/ko/passport-photo/) | [旅券・ビザ写真](https://pixbori.com/ja/passport-photo/) |
+| Resize a signature, with or without a photo | [Signature resizer](https://pixbori.com/en/signature-resizer/) · [Photo and signature resizer](https://pixbori.com/en/photo-signature-resizer/) | — | — |
+| HEIC → JPG | [HEIC to JPG](https://pixbori.com/en/heic-to-jpg/) | [HEIC를 JPG로 변환](https://pixbori.com/ko/heic-to-jpg/) | [HEICをJPGに変換](https://pixbori.com/ja/heic-to-jpg/) |
+| Convert a scan to grayscale | [Convert image to grayscale](https://pixbori.com/en/grayscale-image/) | [이미지 흑백 변환](https://pixbori.com/ko/grayscale-image/) | [画像をグレースケールに変換](https://pixbori.com/ja/grayscale-image/) |
+| Change the file format | [Convert images](https://pixbori.com/en/convert-images/) | [이미지 형식 변환](https://pixbori.com/ko/convert-images/) | [画像形式変換](https://pixbori.com/ja/convert-images/) |
+| Compress PDF | [Compress PDF](https://pixbori.com/en/compress-pdf/) | [PDF 용량 줄이기](https://pixbori.com/ko/compress-pdf/) | [PDF圧縮](https://pixbori.com/ja/compress-pdf/) |
+| Split a PDF by file size | [Split PDF by size](https://pixbori.com/en/split-pdf-by-size/) | [PDF 용량별 분할](https://pixbori.com/ko/split-pdf-by-size/) | [PDF容量分割](https://pixbori.com/ja/split-pdf-by-size/) |
+| Turn photos into one PDF | [JPG to PDF](https://pixbori.com/en/jpg-to-pdf/) | [JPG를 PDF로 변환](https://pixbori.com/ko/jpg-to-pdf/) | [JPGをPDFに変換](https://pixbori.com/ja/jpg-to-pdf/) |
+| Merge photos and PDFs | [Merge PDFs](https://pixbori.com/en/merge-images-pdf/) | [PDF 합치기](https://pixbori.com/ko/merge-images-pdf/) | [PDF結合](https://pixbori.com/ja/merge-images-pdf/) |
+| Save pages as JPG or PNG | [PDF to JPG or PNG](https://pixbori.com/en/pdf-to-jpg/) | [PDF를 JPG·PNG로 변환](https://pixbori.com/ko/pdf-to-jpg/) | [PDFをJPG・PNGに変換](https://pixbori.com/ja/pdf-to-jpg/) |
+| Reorder, rotate or remove pages | [Organize PDF pages](https://pixbori.com/en/organize-pdf/) | [PDF 페이지 정리](https://pixbori.com/ko/organize-pdf/) | [PDFのページ編集](https://pixbori.com/ja/organize-pdf/) |
+| Check each file and the total | — | [제출 전 파일 용량 확인](https://pixbori.com/ko/file-size-guide/) | — |
+| Crop, adjust or pixelate a photo | — | [사진 편집기](https://pixbori.com/ko/image-editor/) | — |
 
 **Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB worked example](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
 
