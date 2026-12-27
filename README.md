@@ -145,6 +145,8 @@ Select **Compress and verify PDF**. If the size passes, use **Download verified 
 
 To try this without selecting personal documents, choose **Try a sample PDF** and run the size check. In our local test on 27 December 2026 (KST), the two-page sample came out at 86,883 bytes in Chromium and 103,976 bytes in WebKit. Both saved copies reopened with two pages. A separate 240,000-byte test PDF with no images stayed over the 200 KB limit in both browsers. The result depends on the file and browser.
 
+**Does the form ask for a searchable PDF?** Open the downloaded English sample and search for `original page 2`, then `Sample document`. The line at the bottom of page two is text. The heading in the middle is part of a picture. A viewer with automatic text recognition may find both. For your own file, try the same reference number in the original and the smaller copy.
+
 #### The PDF passed 200 KB. Can you still read the amount?
 
 **Check the smallest digits in the saved file against the original.** I tried PixBori on a four-page test scan. The 120,940-byte PDF passed the size check. Text recognition (OCR) returned **4,827.45** for an amount printed as **4,827.35**.
