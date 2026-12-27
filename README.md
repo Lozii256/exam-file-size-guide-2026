@@ -211,6 +211,14 @@ Korean applications often use the same *3.5 × 4.5 cm* label with **different pi
 | **Discord server icon** | Icon | PNG/JPG | ≥128×128 px (512×512 recommended; docs 1024×1024) | — | Circular crop. | ✅ |
 | **Gmail attachment limit** | Attachments | Any | — | **25 MB total** (personal) | Workspace admin-configurable; Enterprise Plus up to 50 MB send / 70 MB receive if enabled (from 2026-02). Over 25 MB, Gmail auto-switches to a Drive link; attachments count toward Google storage. | ✅ |
 
+### Canada IRCC upload limits
+
+Check the name of the account you are uploading to before resizing a file. The **IRCC secure account** and **Permanent Residence Portal** allow **4 MB per file**. The **IRCC Portal**, including its new version, allows **5 MB per file**. The citizenship and asylum portals list **4 MB per file**. [Official IRCC limit by account](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1123).
+
+For a supporting scan that exceeds the limit, keep your original and resize a copy. Open the copy and check every page at a readable zoom, including small text, dates and stamps, before uploading. For an IRCC form with a **Validate** button, follow the separate barcode-form instructions: validate it and save the filled PDF for online upload. Printing or flattening the form can remove fields, so keep that validated file separate from scans you resize.
+
+*Prepared by the PixBori team. Account limits checked December 27, 2026.*
+
 ---
 
 ## Japan
