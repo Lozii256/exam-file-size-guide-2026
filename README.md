@@ -235,6 +235,22 @@ Korean applications often use the same *3.5 × 4.5 cm* label with **different pi
 | **Discord server icon** | Icon | PNG/JPG | ≥128×128 px (512×512 recommended; docs 1024×1024) | — | Circular crop. | ✅ |
 | **Gmail attachment limit** | Attachments | Any | — | **25 MB total** (personal) | Workspace admin-configurable; Enterprise Plus up to 50 MB send / 70 MB receive if enabled (from 2026-02). Over 25 MB, Gmail auto-switches to a Drive link; attachments count toward Google storage. | ✅ |
 
+### Why is my 5-second GIF still over 256 KB?
+
+Trim the source clip first. Doubling the playback speed of our 10-second GIF made it play in 5 seconds, but it still had 100 frames and took up 472,509 bytes. Keeping only the first 5 seconds cut the frame count in half.
+
+We used the same 128 × 128 stopwatch video for all three exports. Each GIF below takes **5 seconds** to play once.
+
+| Source clip | Speed | Frames sampled per source second | Frames saved | GIF size |
+| --- | --- | ---: | ---: | ---: |
+| 10 s | 2× | 10 | 100 | 472,509 bytes |
+| 5 s | 1× | 10 | 50 | 223,779 bytes |
+| 5 s | 1× | 6 | 30 | 134,344 bytes |
+
+If a shorter clip works for you, set **GIF length** to 5 seconds and **Playback speed** to 1×. If the file is still too large, lower **Frames sampled per second** to 6. Watch a full loop to check that short gestures are still visible.
+
+*We’re the PixBori team. We tested the [Video to GIF](https://pixbori.com/en/video-to-gif/) converter locally on December 28, 2026, with a timer clip we made. Your file size will depend on the footage.*
+
 ### Canada IRCC upload limits
 
 Check the name of the account you are uploading to before resizing a file. The **IRCC secure account** and **Permanent Residence Portal** allow **4 MB per file**. The **IRCC Portal**, including its new version, allows **5 MB per file**. The citizenship and asylum portals list **4 MB per file**. [Official IRCC limit by account](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1123).
