@@ -289,6 +289,8 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 
 **Worked example** · [My JPG is under 100 KB. Why did the pixel check fail?](guides/jpg-under-100kb.md) Compare small print at three settings in Chromium and see file sizes from both browsers.
 
+[Each JPG was under 500 KB. Why did the PDF top 1 MB?](guides/three-jpgs-one-pdf.md) See what changed when we set one limit for all three pages.
+
 1. **Minimum size limits.** India (SSC, NEET, IBPS, CTET, HTET, TNEA…), Japan (マイナンバー online = 20 KB), the UK passport (50 KB) and Canada's digital passport photo (200 KB) all reject files that are *too small*. If you fall below a minimum, export again from the original at higher quality within the required dimensions.
 2. **Live photo capture.** SSC 2026 (CGL/CHSL) and NTA exams (NEET, JEE Main, CUET, UGC-NET) use live capture. JEE Main 2027 also requires a separate scanned photo. Check the notice for your exam and year.
 3. **Never "remove the background" on an ID photo.** Passport, visa, OCI, Canada passport, マイナンバー and 在留カード rules all require an *unaltered* photo; background removal or retouching is a rejection ground. Re-shoot against the required background.
