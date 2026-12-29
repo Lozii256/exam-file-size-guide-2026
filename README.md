@@ -257,6 +257,8 @@ We used the same 128 × 128 stopwatch video for all three exports. Each GIF belo
 
 If a shorter clip works for you, set **GIF length** to 5 seconds and **Playback speed** to 1×. If the file is still too large, lower **Frames sampled per second** to 6. Watch a full loop to check that short gestures are still visible.
 
+**Is the saved GIF black even though the preview moves?** Keep the original video and try converting it in a different browser. On December 30, 2026, we tested a short MP4 and a WebM on a local copy of PixBori. In WebKit on Linux, every frame of both GIFs was black. In Chromium, both showed the moving shapes from the videos. We haven’t tested this on an iPhone.
+
 *We’re the PixBori team. We tested the [Video to GIF](https://pixbori.com/en/video-to-gif/) converter locally on December 28, 2026, with a timer clip we made. Your file size will depend on the footage.*
 
 ### Canada IRCC upload limits
