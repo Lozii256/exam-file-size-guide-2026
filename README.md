@@ -322,6 +322,24 @@ If the original fits, keep it. If you need a smaller copy and the issuer allows 
 
 [See the 10 test results](guides/examples/pdf-2mb-check.csv) · 27 December 2026, KST. I tested five synthetic scans locally in two browser engines with a mobile viewport. Three copies differed only in PDF whitespace to test the one-byte boundary. No files went to a submission portal.
 
+### Why does the splitter say “Within limit” at 537 KB?
+
+**Each PDF is under 500 KB. Together they’re over the limit.** Check whether your form gives a limit *per file* or *in total*. In this example, “under 500 KB” means fewer than 500,000 bytes.
+
+| What the form allows | What to check | Does this pair fit? |
+|---|---|---|
+| Two PDFs, each under 500 KB | 268,500 bytes and 268,570 bytes | Yes, both fit. |
+| All attachments together under 500 KB | 537,070 bytes in total | No. |
+| One PDF under 500 KB | The form has one upload field. | No. Keep the pages together and make a smaller copy if edits are allowed. |
+
+I maintain PixBori. To try this without using your own records, download the original [two-page practice PDF](guides/examples/split-500000.pdf) and open [Split PDF by size](https://pixbori.com/en/split-pdf-by-size/).
+
+1. Set **Target size** to **0.5 MB**. The splitter accepts exactly 500,000 bytes, so you get the original file back.
+2. Change the value to **0.499 MB** and run it again. The two downloads are marked **MAPLE** and **CEDAR**. “Within limit” applies to each part. “Output” shows their total.
+3. Try **0.249 MB**. Page 1 alone is too big. The tool stops without saving any parts. Return to **0.499 MB** to try again.
+
+[See the size checks](guides/examples/split-500000.csv). I tested the sample locally in Chromium and Linux WebKit on 29 December 2026 (KST). I used PDF comments to bring the original to exactly 500,000 bytes. The table shows one run. The combined size varied by two bytes in these tests. Splitting can increase or decrease the combined size. Check the saved files before submitting.
+
 ---
 
 ## Machine-readable specs

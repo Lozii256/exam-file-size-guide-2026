@@ -1,0 +1,17 @@
+﻿Browser engine,Viewport width (px),Step,Per-file cap (MB),Original (bytes),PDF files returned,First file (bytes),Second file (bytes),Total (bytes),Result,ZIP check
+Chromium,390,1,0.5,500000,1,500000,,500000,Original returned,Not applicable
+Chromium,390,2,0.499,500000,2,268500,268570,537070,One PDF per page,Same content as individual files
+Chromium,390,3,0.249,500000,0,,,,Page 1 exceeds limit,Not applicable
+Chromium,390,4,0.499,500000,2,268500,268570,537070,One PDF per page,Same content as individual files
+Chromium,1160,1,0.5,500000,1,500000,,500000,Original returned,Not applicable
+Chromium,1160,2,0.499,500000,2,268501,268571,537072,One PDF per page,Same content as individual files
+Chromium,1160,3,0.249,500000,0,,,,Page 1 exceeds limit,Not applicable
+Chromium,1160,4,0.499,500000,2,268501,268571,537072,One PDF per page,Same content as individual files
+Linux WebKit,390,1,0.5,500000,1,500000,,500000,Original returned,Not applicable
+Linux WebKit,390,2,0.499,500000,2,268500,268570,537070,One PDF per page,Same content as individual files
+Linux WebKit,390,3,0.249,500000,0,,,,Page 1 exceeds limit,Not applicable
+Linux WebKit,390,4,0.499,500000,2,268500,268570,537070,One PDF per page,Same content as individual files
+Linux WebKit,1160,1,0.5,500000,1,500000,,500000,Original returned,Not applicable
+Linux WebKit,1160,2,0.499,500000,2,268501,268571,537072,One PDF per page,Same content as individual files
+Linux WebKit,1160,3,0.249,500000,0,,,,Page 1 exceeds limit,Not applicable
+Linux WebKit,1160,4,0.499,500000,2,268501,268571,537072,One PDF per page,Same content as individual files
