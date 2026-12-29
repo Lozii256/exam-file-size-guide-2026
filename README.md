@@ -4,6 +4,8 @@
 
 [JEE Main 2027 file sizes](#jee-main-2027-file-sizes) · [연말정산 영수증 용량 계산](guides/korea-tax-receipts.md) · [JPG under 100 KB but rejected](guides/jpg-under-100kb.md)
 
+**Is a 240 KB PDF too large?** It fits a 500 KB maximum. If your form says **under 200 KB** and allows a smaller copy, [compress the PDF in your browser](https://pixbori.com/en/compress-pdf-to-200kb/). I run PixBori. [Check minimum sizes and per-page limits](#should-i-compress-a-240-kb-marksheet).
+
 Original source checks recorded through **20 December 2026 (KST)**. JEE Main 2027 uploads checked separately on **27 December 2026 (KST)**.
 
 56 India specs · 12 Korea specs · 16 US & global specs · 11 Japan specs
@@ -139,7 +141,7 @@ Suppose the upload field asks for **one PDF**. A 240 KB file can be too large fo
 
 [Print the one-page marksheet checklist (PDF)](guides/examples/marksheet-limit-en.pdf) and write down your own limits before editing a file. The checklist itself is **32,701 bytes**. If the upload requires at least 50 KB, a file this small would fail even though it is well below 500 KB. Use the sheet for practice only. On a phone, tap the address at the bottom of the downloaded PDF.
 
-I run PixBori. If you need a smaller copy, open the [200 KB PDF tool](https://pixbori.com/en/compress-pdf-to-200kb/). It checks the **whole file** in your browser. Choose the maximum first. For a range, enter **Minimum KB (optional)** last because choosing a single-size preset clears that field.
+PixBori checks the **whole file** in your browser. Choose the maximum first. For a range, enter **Minimum KB (optional)** last. Choosing a single size such as **200 KB** clears the minimum.
 
 Select **Compress and verify PDF**. If the size passes, use **Download verified PDF** and reopen the saved copy. Check the names, marks and seals. If you see **Target not met**, check whether you can re-scan the paper document at the resolution allowed by the form. Keep issued originals and signed PDFs intact.
 
