@@ -420,7 +420,7 @@
       "background": null,
       "taken_within_months": null,
       "requirements": ["Colour photo", "200 DPI"],
-      "note": "DPI metadata is not written by browser tools; if the upload screen rejects the DPI tag, save it from an editor that can set DPI.",
+      "note": "Pixel dimensions alone do not set the DPI tag. If the form requires 200 DPI, select 200 DPI in an editor that writes JPEG density metadata, then inspect the saved file. Changing the tag does not add detail to a scan.",
       "verified": true,
       "verified_date": "2026-12-20",
       "sources": ["Protean (NSDL) PAN guidelines (cross-checked by secondary compilations, Oct 2026)"],

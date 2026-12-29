@@ -85,7 +85,7 @@ The [NTA information bulletin](https://jeemain.nta.nic.in/document/information-b
 | IBPS 2026-27 | Signature | JPG/JPEG | 140×60 px (preferred) | 10–20 KB | Black ink on white; no block capitals; must match the attendance-sheet signature. | ✅ |
 | IBPS 2026-27 | Left thumb impression | JPG/JPEG | 240×240 px (preferred; 200 DPI, 3×3 cm) | 20–50 KB | Black or blue ink. | ✅ |
 | IBPS 2026-27 | Handwritten declaration | JPG/JPEG | 800×400 px (200 DPI, 10×5 cm) | 50–100 KB | Black ink on white, English, no capitals. Exact text: *"I, ___ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required."* | ✅ |
-| **PAN — Protean (NSDL)** | Photo | JPEG | ~197×276 px (3.5×2.5 cm @ 200 DPI) | ≤20 KB (some pages say 50 KB — stay ≤20) | Colour. DPI metadata isn't written by browser tools — set it in an editor if the portal checks DPI. | ✅ |
+| **PAN — Protean (NSDL)** | Photo | JPEG | ~197×276 px (3.5×2.5 cm @ 200 DPI) | ≤20 KB (some pages say 50 KB — stay ≤20) | Colour. If the form asks for 200 DPI, check the saved JPEG’s density tag too. A 197 × 276 px image can carry different DPI values. | ✅ |
 | PAN — Protean (NSDL) | Signature | JPEG | ~354×157 px (2×4.5 cm @ 200 DPI) | ≤10 KB | | ✅ |
 | PAN — Protean (NSDL) | Supporting documents | JPEG / PDF | 200 DPI | ≤300 KB per page | Grayscale scan. | ✅ |
 | **PAN — UTIITSL** | Photo | JPEG | 213×213 px (300 DPI) | <30 KB | Colour. | ✅ |
@@ -300,7 +300,7 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 5. **Pixel and KB limits differ even for the "same" photo size.** 3.5×4.5 cm is 137×177 px for national civil service, 413×531 px for passport/TOPIK, and 100 KB for local civil service. Use the exact numbers asked for.
 6. **Password-protected PDFs.** If the form needs an unencrypted copy, use one the issuer allows you to submit. Printing to PDF can remove signature information, form fields or data that the portal reads.
 7. **PDF compression.** [Can a 3 MB scan fit a 2 MB limit?](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit) Image-heavy scans may shrink more than text documents. Reopen the result to check fine print. Split only if the portal accepts multiple files and each part can meet the limit.
-8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. If a portal requires a specific DPI value, inspect the saved file’s resolution tag as well as its pixel dimensions.
+8. **DPI metadata.** Some portals (Korean local civil service 100 DPI, Protean PAN 200 DPI, UTIITSL PAN 300/600 DPI) check the DPI tag. If a portal requires a specific DPI value, inspect the saved file’s resolution tag as well as its pixel dimensions. I maintain PixBori. In the **Photo and signature resizer**, choose **200 DPI** under **JPEG density metadata** if that’s what your form requests. I exported the same 197 × 276 px sample at 200 and 300 DPI in Chromium and WebKit. Both saved the chosen tag. The pixels stayed the same, so changing the tag won’t sharpen a blurry scan.
 9. **DV-2027 was not published as of 2026-12-20.** Don't trust dates or forms from older DV years; check dvprogram.state.gov.
 10. **Upload screen wins.** Where this guide, a secondary site, and the portal's upload screen disagree, the portal is the final word.
 
