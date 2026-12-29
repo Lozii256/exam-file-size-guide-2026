@@ -141,9 +141,9 @@ Suppose the upload field asks for **one PDF**. A 240 KB file can be too large fo
 
 [Print the one-page marksheet checklist (PDF)](guides/examples/marksheet-limit-en.pdf) and write down your own limits before editing a file. The checklist itself is **32,701 bytes**. If the upload requires at least 50 KB, a file this small would fail even though it is well below 500 KB. Use the sheet for practice only. On a phone, tap the address at the bottom of the downloaded PDF.
 
-PixBori checks the **whole file** in your browser. Choose the maximum first. For a range, enter **Minimum KB (optional)** last. Choosing a single size such as **200 KB** clears the minimum.
+On the 200 KB page, choose **10 KB to under 200 KB** if those are your limits. For a different range, set the maximum first, then enter **Minimum size (KB, optional)**. A button such as **200 KB** clears the minimum. The check applies to the whole PDF.
 
-Select **Compress and verify PDF**. If the size passes, use **Download verified PDF** and reopen the saved copy. Check the names, marks and seals. If you see **Target not met**, check whether you can re-scan the paper document at the resolution allowed by the form. Keep issued originals and signed PDFs intact.
+Select **Compress and check size**. If the size passes, use **Download verified PDF** and reopen the saved copy. Check the names, marks and seals. If you see **Target not met**, check whether you can re-scan the paper document at the resolution allowed by the form. Keep issued originals and signed PDFs intact.
 
 To try this without selecting personal documents, choose **Try a sample PDF** and run the size check. In our local test on 27 December 2026 (KST), the two-page sample came out at 86,883 bytes in Chromium and 103,976 bytes in WebKit. Both saved copies reopened with two pages. A separate 240,000-byte test PDF with no images stayed over the 200 KB limit in both browsers. The result depends on the file and browser.
 
@@ -343,7 +343,11 @@ If the original fits, keep it. If you need a smaller copy and the issuer allows 
 | All attachments together under 500 KB | 537,070 bytes in total | No. |
 | One PDF under 500 KB | The form has one upload field. | No. Keep the pages together and make a smaller copy if edits are allowed. |
 
-I maintain PixBori. To try this without using your own records, download the original [two-page practice PDF](guides/examples/split-500000.pdf) and open [Split PDF by size](https://pixbori.com/en/split-pdf-by-size/).
+I maintain PixBori. If the **combined limit** is under 500 KB and you keep the first file at 268,500 bytes, the second can be at most **231,499 bytes**. It needs to shrink by at least 37,071 bytes.
+
+To check this on the [500 KB PDF page](https://pixbori.com/en/compress-pdf-to-500kb/), open **Do all attachments have to total under 500 KB?** Enter `268500` for the other file and select only the second PDF. If the form gives each file its own limit, leave that box empty. Keep signed originals intact.
+
+To try the split without using your own records, download the original [two-page practice PDF](guides/examples/split-500000.pdf) and open [Split PDF by size](https://pixbori.com/en/split-pdf-by-size/).
 
 1. Set **Target size** to **0.5 MB**. The splitter accepts exactly 500,000 bytes, so you get the original file back.
 2. Change the value to **0.499 MB** and run it again. The two downloads are marked **MAPLE** and **CEDAR**. “Within limit” applies to each part. “Output” shows their total.
@@ -416,7 +420,7 @@ The tables above tell you the target numbers. I maintain [PixBori](https://pixbo
 | Check each file and the total | — | [제출 전 파일 용량 확인](https://pixbori.com/ko/file-size-guide/) | — |
 | Crop, adjust or pixelate a photo | — | [사진 편집기](https://pixbori.com/ko/image-editor/) | — |
 
-**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB](https://pixbori.com/en/compress-pdf-to-500kb/) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB worked example](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
+**Extra English presets (live):** image → [20 KB](https://pixbori.com/en/compress-image-to-20kb/) · [50 KB](https://pixbori.com/en/compress-image-to-50kb/) · [200 KB](https://pixbori.com/en/compress-image-to-200kb/) · [500 KB](https://pixbori.com/en/compress-image-to-500kb/); PDF → [50 KB](https://pixbori.com/en/compress-pdf-to-50kb/) · [100 KB](https://pixbori.com/en/compress-pdf-to-100kb/) · [200 KB worked example](#should-i-compress-a-240-kb-marksheet) · [300 KB](https://pixbori.com/en/compress-pdf-to-300kb/) · [500 KB combined limit](#why-does-the-splitter-say-within-limit-at-537-kb) · [1 MB](https://pixbori.com/en/compress-pdf-to-1mb/) · [2 MB worked example](#can-a-3-mb-pdf-fit-a-2-mb-upload-limit); video → [compress-video](https://pixbori.com/en/compress-video/) · [video-to-gif](https://pixbori.com/en/video-to-gif/).
 
 **Full guides on PixBori (live):** [SSC signature resize — 6×2 cm, 10–20 KB](https://pixbori.com/en/ssc-photo-signature-size/) · [IBPS photo, signature, thumb & declaration resizer](https://pixbori.com/en/ibps-photo-signature-size/).
 
