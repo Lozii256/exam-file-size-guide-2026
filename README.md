@@ -201,6 +201,8 @@ Korean applications often use the same *3.5 × 4.5 cm* label with **different pi
 
 **PDF에서 JPG 꺼내기** · [PDF 두 개를 바꿨는데 한 문서가 빠졌다면](guides/korea-pdf-missing-pages.md) 결과가 네 장으로 같아도 들어 있는 쪽은 다를 수 있습니다. 5쪽과 3쪽짜리 연습 파일로 확인해 보세요.
 
+**PDF 한 개만 첨부할 때** · [2·5·6쪽만 한 파일로 남기기](guides/korea-pdf-selected-pages.md) `2,5-6`을 넣으면 왜 파일이 둘로 나뉘는지, 여섯 쪽짜리 연습 문서로 확인해 보세요.
+
 ### 가로 사진을 PDF로 만들면 왜 작게 보일까요?
 
 가로로 찍은 영수증을 세로 A4에 넣으면 위아래에 여백이 많이 남습니다. 제출처에서 방향을 따로 정하지 않았다면 **용지 방향을 사진에 맞춰 보세요.**
