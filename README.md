@@ -308,6 +308,15 @@ Japanese applications are driven by **cm/mm print sizes first**; online submissi
 
 **Yes, in this test.** A three-page, 3,000,000-byte scan came out at **693,116 bytes in Chromium** and **766,577 bytes in WebKit**. I reopened both downloads and checked the small codes on all three pages. Your result will depend on the file and browser.
 
+<details>
+<summary>Compare the small print on page 3 before and after compression</summary>
+
+![The original scan and both compressed PDFs show the same 8-point code, SAGE 2875, on page 3.](guides/examples/pdf-2mb-detail.png)
+
+All three rows show the same area at the same zoom. Open your saved PDF next to the original and compare a date or a reference number. If a 6 now looks like an 8, start again from the original. Use a larger file size if the form allows it.
+
+</details>
+
 **If the file already says “2 MB,” check the exact byte count first.** Use *Properties → Size* on Windows or *Get Info → Size* on a Mac. Ignore *Size on disk*. If the upload form gives a number in bytes, follow that number.
 
 | File size in bytes | Under 2,000,000 | Up to and including 2,000,000 |
