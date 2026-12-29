@@ -357,6 +357,8 @@ To try the split without using your own records, download the original [two-page
 
 [See the size checks](guides/examples/split-500000.csv). I tested the sample locally in Chromium and Linux WebKit on 29 December 2026 (KST). I used PDF comments to bring the original to exactly 500,000 bytes. The table shows one run. The combined size varied by two bytes in these tests. Splitting can increase or decrease the combined size. Check the saved files before submitting.
 
+Need **one** PDF from two documents? [Check the merged file against a 500 KB limit and test whether both documents are still searchable](guides/merge-pdfs-under-500kb.md).
+
 ---
 
 ## Machine-readable specs
