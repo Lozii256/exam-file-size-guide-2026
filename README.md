@@ -297,6 +297,14 @@ If a shorter clip works for you, set **GIF length** to 5 seconds and **Playback 
 
 *We’re the PixBori team. We tested the [Video to GIF](https://pixbori.com/en/video-to-gif/) converter locally on December 28, 2026, with a timer clip we made. Your file size will depend on the footage.*
 
+### Why won’t CEAC accept my immigrant visa scan if it’s under 4 MB?
+
+Check the file format before compressing again. A 1 MB PDF that asks for a password meets the size limit, but CEAC won’t accept it. The U.S. Department of State lists a **4 MB limit per file** and recommends PDF. JPG and JPEG are also allowed. Avoid ZIP archives, editable PDFs and password-protected files.
+
+Keep all pages of one document in a single file. If the back has a stamp, seal or writing, include that side too. Reopen the final scan and check that every page is in color, upright and easy to read, with no edges cut off.
+
+*The PixBori team checked the [State Department’s scanning instructions](https://travel.state.gov/content/travel/en/us-visas/immigrate/the-immigrant-visa-process/step-8-scan-collected-documents.html) on December 31, 2026.*
+
 ### Canada IRCC upload limits
 
 Check the name of the account you are uploading to before resizing a file. The **IRCC secure account** and **Permanent Residence Portal** allow **4 MB per file**. The **IRCC Portal**, including its new version, allows **5 MB per file**. The citizenship and asylum portals list **4 MB per file**. [Official IRCC limit by account](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1123).
