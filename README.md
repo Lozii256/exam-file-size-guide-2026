@@ -4,6 +4,8 @@
 
 [JEE Main 2027 file sizes](#jee-main-2027-file-sizes) · [연말정산 영수증 용량 계산](guides/korea-tax-receipts.md) · [JPG under 100 KB but rejected](guides/jpg-under-100kb.md)
 
+[Can you still search a PDF under 200 KB?](guides/searchable-pdf-under-200kb.md) · [아이폰 사진을 .jpg로 바꿔도 첨부가 안 될 때](guides/iphone-heic-jpg-upload.md)
+
 **Is a 240 KB PDF too large?** It fits a 500 KB maximum. If your form says **under 200 KB** and allows a smaller copy, [compress the PDF in your browser](https://pixbori.com/en/compress-pdf-to-200kb/). I run PixBori. [Check minimum sizes and per-page limits](#should-i-compress-a-240-kb-marksheet).
 
 Original source checks recorded through **20 December 2026 (KST)**. JEE Main 2027 uploads checked separately on **27 December 2026 (KST)**.
