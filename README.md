@@ -116,7 +116,7 @@ The [NTA information bulletin](https://jeemain.nta.nic.in/document/information-b
 | HTET 2026 | Thumb impression | JPG | — | 10–30 KB | Left/right hand per screen. | ✅ |
 | **OCI card** | Photo | JPEG | square 51×51 mm; 200×200–900×900 px (MHA FAQ); VFS USA 200–1500 px | 10–200 KB (MHA FAQ; VFS USA: ≤500 KB) | 600–900 px square JPEG under 200 KB passes both. Light solid background (FAQ says "not white" — re-confirm). No retouching. | ⚠️ |
 | OCI card | Signature | JPEG | ratio 1:3 (200×67 – 1500×500 px) | ≤500 KB (VFS USA, secondary) | Confirm on the upload screen. | ⚠️ |
-| **India e-Visa** | Photo | JPEG | square | 10 KB–1 MB (general visa photo PDF: 10–300 KB) | White/light background; no shadow or border; top of head to chin. | ⚠️ |
+| **India e-Visa** | Photo | JPEG | square | 10 KB–1 MB | Use a plain light or white background, show the full head and avoid shadows and borders. PixBori team tip: A 400 KB square JPEG is within the photo size range. A 400 KB scan of your passport bio page exceeds the separate [PDF limit of 10–300 KB](https://indianvisaonline.gov.in/evisa/). | ⚠️ |
 | **IGNOU** | Photo / Signature | JPG | — | ≤100 KB | Checked 2026-12-18. | ⚠️ |
 | IGNOU | Documents | JPG / PDF | — | ≤200 KB per page | Checked 2026-12-18. | ⚠️ |
 | **DU admission** | Documents | PDF | — | 50 KB–1 MB (additional docs 50–500 KB) | Checked 2026-12-18. | ⚠️ |
