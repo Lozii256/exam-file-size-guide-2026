@@ -128,6 +128,7 @@ The [NTA information bulletin](https://jeemain.nta.nic.in/document/information-b
 - **Minimums are traps.** SSC signature (10 KB), NEET certificate PDF (50 KB), CUET signature (10 KB) and TNEA certificate (150 KB) all reject files that are *too small*. If the file falls below the minimum, return to the original and export a higher-quality copy within the required dimensions.
 - **2026 SSC and NTA forms capture the photo live** — do not prepare a photo file for them unless the notice explicitly asks for one.
 - **JEE/NEET vs CUET signature**: JEE/NEET allow up to 100 KB; CUET caps at 50 KB.
+- **[UPSC CBI DSP LDCE 2027](https://upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf#page=4)** — Check both the photo you upload and the one you take in the application. Compressing a JPG won’t fix a blurry live photo. For the signature image, use black ink on plain white paper and sign three times in a vertical stack. Make sure all three signatures are legible. — PixBori team
 
 #### Should I compress a 240 KB marksheet?
 
